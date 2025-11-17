@@ -1,0 +1,20 @@
+PODS:
+  - HXPhotoPicker/Core (5.0.4):
+    - HXPhotoPicker/Resources
+  - HXPhotoPicker/Picker (5.0.4):
+    - HXPhotoPicker/Core
+  - HXPhotoPicker/Resources (5.0.4)
+
+DEPENDENCIES:
+  - HXPhotoPicker/Picker (from `./`)
+
+EXTERNAL SOURCES:
+  HXPhotoPicker:
+    :path: "./"
+
+SPEC CHECKSUMS:
+  HXPhotoPicker: 72d28d523ea0ea6e70ae810fd5c0391f82be2420
+
+PODFILE CHECKSUM: e487ef24e86c1adcc128643c6839e6d817d5709c
+
+COCOAPODS: 1.16.2

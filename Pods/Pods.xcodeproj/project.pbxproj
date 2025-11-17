@@ -1,0 +1,2224 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03D5A98EE2D2D0B2078F317E62F6D896 /* PreviewVideoControlViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = F35C62DBD4531C2DE234CEE809746FF2 /* PreviewVideoControlViewCell.swift */; };
+		05572E665EC6A989FB3A9ABD1BA8D284 /* ProgressHUD.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAC19E29C0E90A5557054B61400EA7A8 /* ProgressHUD.swift */; };
+		0A54136687E6CE293019FF67C37A8A4D /* Core+CALayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6958D8B6DCEE08DA090DEDB00F5FBEA2 /* Core+CALayer.swift */; };
+		0B0B979D04CFDF307533462F5DA2139B /* PhotoError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EDEA9C1FB96753D88971C5AF9859A9D /* PhotoError.swift */; };
+		0CAA50E52D200B184C9E31971987B237 /* PhotoPickerView+Asset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04231EAE2616F52F5F67DA4AE562DF66 /* PhotoPickerView+Asset.swift */; };
+		10C99A78456DF4CF08FD6A6DE111BF47 /* Core+UICollectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E635687C3AA5B3B412C423213DF0C25F /* Core+UICollectionView.swift */; };
+		11D36499E072F6538C9EB0D605A8EB1A /* PhotoPreviewContentLivePhotoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C2EA5439DB56B9F030B967DF40E41B /* PhotoPreviewContentLivePhotoView.swift */; };
+		13A7687A7B95184C928A89B9FE566DEA /* CustomLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DE8866189A3C1CF34F70A72FCEA1BAC /* CustomLanguage.swift */; };
+		13DE826898EA25ABABE5781B39393160 /* PhotoTools+File.swift in Sources */ = {isa = PBXBuildFile; fileRef = 364B2DBB99CDFB90CDD69044BEF5F895 /* PhotoTools+File.swift */; };
+		1460EC8A4D20B467B4118ACF9E2660BA /* SystemCameraConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC0403855FAD24EAB223B9030C45AB36 /* SystemCameraConfiguration.swift */; };
+		14A51F95BC62B2796BF592B3A47A5BF1 /* PhotoListCellConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 837B8E5560EE1B109D6362E92D802B08 /* PhotoListCellConfiguration.swift */; };
+		168FB9E09A2378BE6848EDBF5A12CF4C /* PhotoAlbumViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBEABECCEE14779A04AC2A8435F526A8 /* PhotoAlbumViewController.swift */; };
+		182B868585A0C5E23906926E21025624 /* SelectBoxView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54645E0A7532A357ABCC9FC9B934122F /* SelectBoxView.swift */; };
+		1879B49A626C3C1CB95D272156199739 /* NotAuthorizedConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9F94DD0212D83ABE750BA08703ADE22 /* NotAuthorizedConfiguration.swift */; };
+		1B973DF1324102342CB6513C56770B6F /* LivePhotoError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BCA800615636DE695B7D6C9ACFFFD11 /* LivePhotoError.swift */; };
+		1DDFCC913FC2135A951B3D11B0E3AEF5 /* PhotoPreviewViewController+Toolbar.swift in Sources */ = {isa = PBXBuildFile; fileRef = F57728249CD17A43757DDF910ED9A1CB /* PhotoPreviewViewController+Toolbar.swift */; };
+		1E4C84B76ED124E68607555110AAB619 /* HXPhotoPicker-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = EF655A0323343DC9425583BA4B7F95D2 /* HXPhotoPicker-dummy.m */; };
+		1F2A3535AE5957E5CEE28BB85FCD2F2C /* PhotoPreviewListViewLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = E419699520675BE0AB907B787B48B0A0 /* PhotoPreviewListViewLayout.swift */; };
+		1FB72AE8E5140C898BA3799A96E2DD00 /* PhotoBrowserInteractiveTransition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 216F1B47901C81BE921270F23E812989 /* PhotoBrowserInteractiveTransition.swift */; };
+		20C4FD4EEDA43423A5B21D1C926C0E32 /* PhotoPickerFinishItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 221136DB706CCAF7382DD56727BE5FAE /* PhotoPickerFinishItemView.swift */; };
+		214F750966465066F1BBB7183A076DA3 /* PhotoManager+Language.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAEAF387D84E12918D7166388CC4E68F /* PhotoManager+Language.swift */; };
+		2207C952A5D50AC8E73E65B8F3C946D8 /* PhotoPickerViewController+Preview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26410C753A0857EE4F2B3BB3FCCE5E1C /* PhotoPickerViewController+Preview.swift */; };
+		2244A441F21E973B939D77F66181678B /* PhotoPreviewContentVideoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96322E46B2E9C189AC57BDB2B3AEF56B /* PhotoPreviewContentVideoView.swift */; };
+		225F8FADF0135063FAF6C6291926287C /* PickerManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DE6647F5552A1338B8FFFE5912A4DF8 /* PickerManager.swift */; };
+		2383360DBF0B338ACA44809FDAA0996D /* Core+UIImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38D1A42BC3A247009D066FAF7965C82A /* Core+UIImage.swift */; };
+		2635FC53518CF36EE8A4E460DDFD872B /* PhotoPickerView+Camera.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73638AC6B30747A8D84F6C913B933835 /* PhotoPickerView+Camera.swift */; };
+		2694E685181673F475F0C3C42BC7BDB7 /* PhotoFetchData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B23EA61604C1FB7B3393C962208A5CA /* PhotoFetchData.swift */; };
+		27C9F8542B0C4C6D18526CBF372CC56B /* Picker+LivePhotoTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE2215BDC9DFA53A5D00A7978ECF0E69 /* Picker+LivePhotoTools.swift */; };
+		2863EE13B5A11C0E2238FC3F89E00AF7 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CA0FA23181E1B0F518C7A51B4343E598 /* Foundation.framework */; };
+		286D90C9096EC6A09F8AED580A273C58 /* ImageContentType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F44B1318D0AF314EEA6E387D3A302EC /* ImageContentType.swift */; };
+		29156CD6FA844E0174BC3239BF33E366 /* PhotoPickerPageViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D53B14086BEA03EF46BDE1979B1C5A8F /* PhotoPickerPageViewController.swift */; };
+		296A34BF65B07AFB3007D71EF99CB9DD /* AssetManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DBB86181844ED1DB9E7D4272E52750A /* AssetManager.swift */; };
+		29BD5F0C88E54FCF34A17A805CFC9135 /* PhotoImageCancelItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 886E5C72B5870B327E370CA0ABF8C951 /* PhotoImageCancelItemView.swift */; };
+		2BD40ED2A9BF47AC62B6F537689D3849 /* PhotoSplitViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99B2AF70352CAFCF74F5CEBDD94B44DF /* PhotoSplitViewController.swift */; };
+		2C09D6CBB4CDDAF897CFD505863C67BE /* PhotoPickerViewController+AlbumView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B7E31CA1C61D5ABE30EB555D599D897 /* PhotoPickerViewController+AlbumView.swift */; };
+		2C94328384DC4C713DF28E2E762D7C14 /* PhotosUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E4C4C22A0FB5ACB79DC6700191E54B09 /* PhotosUI.framework */; };
+		2D4169AE49C824D0E4FF6FA5827E02BA /* HXLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAB4E02E5D4DAA48C10DCCAC2E3741C2 /* HXLog.swift */; };
+		2E8A4A52091B81F6A44B14C079C130BA /* PhotoPickerView+Function.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B153E1E5A2DFF7D584B1FCCF2D0356C /* PhotoPickerView+Function.swift */; };
+		2F71810CDD4B5D899B755C0340C450A1 /* PickerTransition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02E7147C3417C0D7DD683BB1D04E293B /* PickerTransition.swift */; };
+		315F682FB326E59F7C26C4C00B46CA0F /* PhotoPickerController+Transitioning.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0DD5DCC63B7C883CD9843704FDC1B6E /* PhotoPickerController+Transitioning.swift */; };
+		32BE94F4512C6A469842254D931BD176 /* Pods-HXPhotoPickerExample-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 70B90DB691AA8A0F8054A369EAC03E0A /* Pods-HXPhotoPickerExample-dummy.m */; };
+		3426D9495D6E7DAED481C91A04031CB2 /* PhotoAlbumList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37343D720C5EA4BB581D561163EE6128 /* PhotoAlbumList.swift */; };
+		3493A26C6EEB459578C901F8D63B6221 /* PhotoAsset+Network.swift in Sources */ = {isa = PBXBuildFile; fileRef = 048B6E86C78CC20DF44F24829B750153 /* PhotoAsset+Network.swift */; };
+		34C6608DB923395C2179F114D97357BB /* Pods-SwiftUIExample-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 86C3E1096460DB49E4172FE727E03F93 /* Pods-SwiftUIExample-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		352F255DA3924FD96E91E293B2420247 /* PhotoAlbumCollectionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0542BC440261DD539254310A098F143 /* PhotoAlbumCollectionCell.swift */; };
+		35D4842DC35BED5ACD16062B426DAD6D /* CaptureVideoPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A7F8AFA9CBE2D99E78F688C303B1F18 /* CaptureVideoPreviewView.swift */; };
+		36A9B1FAF849F3F994C58FC1787228F8 /* PhotoPickerWeChatViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA1CE862BFAAFC16F1F50C6A085D2643 /* PhotoPickerWeChatViewCell.swift */; };
+		3969CEA2FEB2DF213DF888CDC87CE845 /* AssetManager+VideoURL.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C2262A676590DF0AE9F6AD1654D905E /* AssetManager+VideoURL.swift */; };
+		3A25DB51C018B73B1021A7D6FC04EE6C /* PhotoPickerControllerAnimationTransitioning.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD4A3D856313E08AB4796D157DE60907 /* PhotoPickerControllerAnimationTransitioning.swift */; };
+		3B1C40A1E64B6E41707E2983C7C7CA8B /* Core+UIBarButtonItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDAB467C0640BDCB0F4CBC287D300EFE /* Core+UIBarButtonItem.swift */; };
+		3B4202DDBDA11D7B08F740F3A418E10C /* PickerConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C22516CFA03B3CC3B94EC12262814AA /* PickerConfiguration.swift */; };
+		3C069BAE491858C9AD1AE3170D387909 /* ArrowViewConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB3D992252DA0776F9AB1C2064FC469F /* ArrowViewConfiguration.swift */; };
+		3C59C0B950877B213BC28349AB7E76B7 /* PhotoAsset+Image.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1715C069AB6D5EEF1C5C225ADE5D85D /* PhotoAsset+Image.swift */; };
+		3C9E5BF952371DAA3D96DE65F052659F /* ProgressIndefiniteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CCE884AA86C45892EB002E838B51AC3 /* ProgressIndefiniteView.swift */; };
+		3DA6E6E13131B5587D24F15DDCE74CA7 /* SelectBoxConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA646EF6F8E7F9068EFAAC45AF279A4 /* SelectBoxConfiguration.swift */; };
+		3F27A312EAA30D112CE19BBB6BA22620 /* TickView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D70EDFABB4AE567887DB50CF0EA5C479 /* TickView.swift */; };
+		406A3001F1F180D444FE0B23EA733665 /* AlbumListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ACAE37069D4BB41E6E12B4EBD27041A /* AlbumListView.swift */; };
+		40F333B817196BFE676CFBDEA7AEC975 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CA0FA23181E1B0F518C7A51B4343E598 /* Foundation.framework */; };
+		41A77E4D4ED3BFB1E9C20AE990F7DAA5 /* PhotoAsset+FileSize.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42719DD9BD1EEA2CD9B069D4A0104FEE /* PhotoAsset+FileSize.swift */; };
+		42D76C501B4A6A7ACF0A839F03A5933A /* PhotoPeekViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13BE5588CA2D09A80330D0627B306675 /* PhotoPeekViewController.swift */; };
+		43AE5D456756070E78D4D037A016B793 /* PhotoPreviewViewControllerProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F991DB34E394B2537E8FDC4E61F992D /* PhotoPreviewViewControllerProtocol.swift */; };
+		447B8FFD9EA2AE32DBFADDB7C784E807 /* Core+UIColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EDCDCBEBE90B1CE7F972992396F2034 /* Core+UIColor.swift */; };
+		4667882158E5BB6729C301F58A82B77E /* AlbumViewBaseCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79C5B9CC895C2A9BA7F4E669A951E4A6 /* AlbumViewBaseCell.swift */; };
+		47410A40960E1ECA311BB5D44C658459 /* ExportPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBCFDBFE257D7769DE4E919E8142AFF1 /* ExportPreset.swift */; };
+		4A1F0E80DA5F11197704465E92EF75D8 /* NetworkAsset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B2CFB25EAF690366E99DE8FA914E8F0 /* NetworkAsset.swift */; };
+		4E10D172FCF39CF610CA3C3B2B8648DF /* PhotoToolBarEmptyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EED1F39E69C4CC9A5944CC3F8F8A449C /* PhotoToolBarEmptyView.swift */; };
+		4E5EC8D1AD3028AD8BF8E355F698162D /* Core+Data.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22372F634520E2A8191A27967DFD52E4 /* Core+Data.swift */; };
+		4E91935EFDA5DCD1F667D4660F735E63 /* HXImageViewProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFD4FD1BFF629445646F8462FA3AE966 /* HXImageViewProtocol.swift */; };
+		4F65D2169C470F574CAE0033DF2C9726 /* Core+String.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A5AFEF1B5F8AD489A78CAEFA264EC2B /* Core+String.swift */; };
+		508066AC07E0E89A066E05874125238B /* PhotoPickerViewController+Toolbar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BF390B534FEF51F95AA1AF976D9B57D /* PhotoPickerViewController+Toolbar.swift */; };
+		51EBD8BA268037AEB1C97ED5EE7BC9AE /* PhotoPickerControllerInteractiveTransition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B2CD5B17372F5EFF37DF1550CE60D38 /* PhotoPickerControllerInteractiveTransition.swift */; };
+		525A3384773BAB78D7BF7B35DDBA8C65 /* PhotoPickerController+Internal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E198675377DA39CC05583D7032FA950 /* PhotoPickerController+Internal.swift */; };
+		52E2336DA7EF08F9425CCC1B31AE6AB8 /* PhotoHUDConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1F0448C1A1C4DE81916433109E7F4ED /* PhotoHUDConfig.swift */; };
+		5314BCCB26CF3F7A7616165CC37BDD73 /* PhotoPickerViewController+Camera.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2BEDCA97A85218C396B0CCD4021833F /* PhotoPickerViewController+Camera.swift */; };
+		5333BCF5F856A6696A25B3CA5BD190D8 /* IndicatorType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B36ACFC95AE03AFAEE8C63C36955FE4 /* IndicatorType.swift */; };
+		554EBAF1E8661C58D0D3860DCEF00DB9 /* PhotoPickerViewController+FetchAsset.swift in Sources */ = {isa = PBXBuildFile; fileRef = A77B51404C8BC6471055C523E5268849 /* PhotoPickerViewController+FetchAsset.swift */; };
+		558666331D5BD2602B8B9097F8ED34FE /* PhotoControllerEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF35E2237225CEDEAA1AF040EFB93004 /* PhotoControllerEvent.swift */; };
+		55EC40C513DE991CF68E15587D26ADA7 /* PhotoPickerListCondition.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAE384110B58D023D8722F2469D05F3E /* PhotoPickerListCondition.swift */; };
+		56CD9E5578D0B31021C4353522DB1EE9 /* ProgressCircleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B514247B7EC6ADA33BDE3FD820CE8CB /* ProgressCircleView.swift */; };
+		56FC6B31222FA8A6DF1961E8E2A52FF3 /* PhotoTextCancelItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD8A1A576C8A910AC8EA7B893140280A /* PhotoTextCancelItemView.swift */; };
+		5A9AA89DF12BF278291F0E84F7F3BA42 /* PlayButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39D3E958BEE1D734DD0A9180882CB1CB /* PlayButton.swift */; };
+		5D8EAC240D1F58B570D1F66C70EA0079 /* PhotoPickerControllerFectch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F5EA205DADB621B18C5DD551C90C52F /* PhotoPickerControllerFectch.swift */; };
+		5DB66860F19A7D971B64E7A9A6F4CFC1 /* Core+UIFont.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B5D8F653A3AC02DF965195F0523BA68 /* Core+UIFont.swift */; };
+		5EB206F78C4F234F5FA21C31AF29F4E0 /* PhotoPickerViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE626C258769896D3F885021684B2445 /* PhotoPickerViewCell.swift */; };
+		5EECAE51D10757E08B1133E26F65D315 /* PhotoPickerControllerAnimator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22910B486A52F74B5F09BE2304F7C355 /* PhotoPickerControllerAnimator.swift */; };
+		5F38F78D3B5459A918F571A1ADF0655A /* PhotoAsset+Codable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F5F82E6BA632061D8C84491D1CD9788 /* PhotoAsset+Codable.swift */; };
+		5F4D708C05A298388EEF55AC7C900CB1 /* AssetManager+Asset.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBBEAEAD71659C798EC30DE3B72BA204 /* AssetManager+Asset.swift */; };
+		5FF942D7A7FFC7C6DC4CEB63A87AA562 /* HXPhotoPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = A82827B6C52320B77F552F799EC0065A /* HXPhotoPicker.swift */; };
+		62A7F6B74367F184F6DB48DE2C076BE9 /* PhotoPickerController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57E1641D9E661475788C6FE270CFAE0D /* PhotoPickerController.swift */; };
+		62B275994A6566EC8275D1E0A838189E /* PhotoPreviewViewController+CollectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 447C311F8F957CF3EAE1AD31CBD8650F /* PhotoPreviewViewController+CollectionView.swift */; };
+		62E97573FDD65B9FDB097C4B9F2213AC /* Pods-SwiftUIExample-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 020F6583480E4355E569E0909AD46925 /* Pods-SwiftUIExample-dummy.m */; };
+		640D5C9F797AE245B065D8A880204A31 /* Core+AVAsset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80D4B6EFBBC366F7FB7979F59449DD0B /* Core+AVAsset.swift */; };
+		648B2B65943AA1BA25050E34CA35880C /* HXTableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42A13E0B3BDF4DFD556BC5C481742CAF /* HXTableView.swift */; };
+		65DA089129A83F68CE9095961388602B /* PhotoAsset+Request.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6AE0BA3D60FE01E452AED54D84DCAC0 /* PhotoAsset+Request.swift */; };
+		65F086A7F6EE5F7750EF06D8CB4F8135 /* Picker+ConfigExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8730145A6F91A5AEE22C151043F5E8A9 /* Picker+ConfigExtension.swift */; };
+		67DFFB74F8B455427EA59C28FC1796E7 /* PhotoPickerSelectableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09402F6CEB7D647271AE78F6C977D436 /* PhotoPickerSelectableViewCell.swift */; };
+		67FAA629DDD0404C0A38D8C01397090E /* PhotoPickerData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9945C0951730635161FA3967849CFDDA /* PhotoPickerData.swift */; };
+		68CD5EC2F40806FB6A9167FA330CBFBF /* PreviewVideoViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F3FB71618FCAD1CC240970DC52C9C30 /* PreviewVideoViewCell.swift */; };
+		68E8EC98D5C76D846E8B8D984C7B6919 /* HXCollectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C65309835B12DE0F75F79920C00A4D90 /* HXCollectionView.swift */; };
+		692C2B24285674C82D2A4D2699071805 /* ProgressImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41D728F603F1DC8BDE4E64BEF501D3F4 /* ProgressImageView.swift */; };
+		6A95FD422374EABAC0B515D89044FD10 /* AssetError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 839D190E5893A5C0B1DACD5BB6D84B0B /* AssetError.swift */; };
+		6E2D03CC4556E14D2F90154C827842C9 /* EmptyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46B031358463A9FFE77A68D7EB4F33A3 /* EmptyView.swift */; };
+		6E49B21E60A01266718907AE15BDF963 /* PhotoPickerListConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8370EBC9964691FECB773579F0912474 /* PhotoPickerListConfig.swift */; };
+		6EEEE785E5271FF1578D83F9904F930C /* Picker+UIViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C63642984935E320AA2CC7BEF74C6E7 /* Picker+UIViewController.swift */; };
+		6F315B04E6A86E1C8839D8A7AD4D8674 /* Core+Bundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2BF5F6C6D794F0B9B3471907320A36F /* Core+Bundle.swift */; };
+		6F7BFAE953ED3291B262CFB5CE8FCC79 /* AlbumListConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BC52E0386313479EFA0C0F37C489D5F /* AlbumListConfiguration.swift */; };
+		6FED5EBD8B824CCC0046488463D1FA5B /* PhotoPreviewListViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73D1EA87A62839938C929F7C076E2642 /* PhotoPreviewListViewCell.swift */; };
+		70DDA0ABADA7FB20F353DB324FF63939 /* Core+UIViewRTLFrame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F6D25C01F24236C6B7596EB80CBC214 /* Core+UIViewRTLFrame.swift */; };
+		71001A8BDF461378E04D6FFBD35BC26A /* PhotoPickerBottomNumberView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 827F121A4A7E96E1473A13324F99024D /* PhotoPickerBottomNumberView.swift */; };
+		73DE7340B9E46B3994A4794C925CD714 /* PhotoBrowser.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC846E552DB647AEC29F8A5ADEF71675 /* PhotoBrowser.swift */; };
+		746B2FD83F55B2B2F97605D546144DB8 /* PhotoPreviewViewController+NavigationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22D7C57922BDBE15592FB51156B26E8A /* PhotoPreviewViewController+NavigationController.swift */; };
+		760BB1A123A4DCD30852F70DAD30B8B4 /* PhotoThumbnailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FCE747BF2763B9E8D7F10DC2FB18284 /* PhotoThumbnailView.swift */; };
+		765CDFDE64D649635DA5E9B652D183CD /* DeniedAuthorizationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E7A62949CACBC05E81C4870AE5EED27 /* DeniedAuthorizationView.swift */; };
+		76B69EC3BF8FA21F7B036A59281C4ED8 /* HXPhotoPicker.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 40BAE5F99A1F56F5D387DE56748A7607 /* HXPhotoPicker.bundle */; };
+		7772927F97A2E4E2C5C3FC25C56AE69F /* PhotoTools+Camera.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80950974FE382CBB56EC408D1E96A278 /* PhotoTools+Camera.swift */; };
+		778E94EF3E3BF12A2BFA3F679E4EF36A /* AssetManager+AVAssetExportSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CDA2A443FB82968D47230F980ADB304 /* AssetManager+AVAssetExportSession.swift */; };
+		78473ADC4F2CBED7DB88A217D21BF5EB /* AssetResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB9440D4D081FE6CC4CFC5E772C5CAB8 /* AssetResult.swift */; };
+		7A07470FF6C97543C407897C846448BF /* PhotoPreviewViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 843530C45C144D2E919C5580EE70B3EB /* PhotoPreviewViewCell.swift */; };
+		7CF17B0A4697BFB1A0E8B526949FF786 /* VideoPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 521CD26A228D1E6726741353CCBBE3A6 /* VideoPlayerView.swift */; };
+		802529D055A44AFD90061A77EEDF2AA9 /* PhotoPickerList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A968D30ACDE7C5E8DBDBC11BBEC31B4 /* PhotoPickerList.swift */; };
+		803873EDAE4FA84DBDBA286056406146 /* PhotoManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D1877F0332A17D181A9D7E0DBFC4EB6 /* PhotoManager.swift */; };
+		8051F3B873A01B8209AB7FF4EEDED21B /* PhotoFetchAsset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 958168EE727366C0CCFF5E22D689FCB6 /* PhotoFetchAsset.swift */; };
+		813C317C63C2583B8A8F4C3180C641B9 /* PhotoToolBarGlassView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDC687CBDAA3D145D1BDAF110792E6E1 /* PhotoToolBarGlassView.swift */; };
+		820446A1DE059CC5D7EDAC711155B66C /* PhotoPreviewSelectedViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCB270F702A5B7D0A67EB5EADF652193 /* PhotoPreviewSelectedViewCell.swift */; };
+		83AD32674446DCDCB79D5A8180AD0047 /* AlbumTitleViewConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5CE0046BEE2674C5D3C6D5E8702B61F /* AlbumTitleViewConfiguration.swift */; };
+		83ED5B324B0F4A3011111ADB49C9DE73 /* Picker+PhotoTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = 147B9A3716F5B738C546CD7DD3F333D2 /* Picker+PhotoTools.swift */; };
+		845FDE4D43A9AA5BD051793F151CC77E /* AssetManager+PlayerItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = F91DC5BCBFBB8452F187D5173B8B9ED7 /* AssetManager+PlayerItem.swift */; };
+		896921070E52734B65DE731EA6D53AAD /* AlbumViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD6976E57714440F91A3C7DA9702B8C9 /* AlbumViewController.swift */; };
+		8A97DF4C7756723D75C13A6F6041D3EA /* LocalAsset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83E7797714FC21A62BAF39D5EFF4F169 /* LocalAsset.swift */; };
+		8C038D5BDC49A5A8EA522EB087C4DBFA /* Core+FileManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF6A9AFAD80585E37B6D645B76CE9192 /* Core+FileManager.swift */; };
+		8C578B275FB99FDDB976FA2A95C5B49D /* PhotoToolBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E51D8432A6F3E8A25E26DC6AC8C7AA5D /* PhotoToolBarView.swift */; };
+		8D40E0CD8C04B492D02C01DC34B4C531 /* PhotoMyAlbumViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2B8929C4D74A4638CC063D463DC7592 /* PhotoMyAlbumViewController.swift */; };
+		8E3B7CB6CDDC8A189F7FDB4AAD531057 /* PhotoBrowserAnimator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08FE4D32454B49E33A99A0B75DE1CE7B /* PhotoBrowserAnimator.swift */; };
+		8E855F0F5D904788154D9D4944DEFCDD /* PhotoAsset+Local.swift in Sources */ = {isa = PBXBuildFile; fileRef = 389B4A595E0CA606A3B9F2F4176CE5AD /* PhotoAsset+Local.swift */; };
+		90F7633A05DEC561AE8B319FFE078431 /* PhotoPreviewListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1EBC618A0FB79F2A375C7287000B4E8 /* PhotoPreviewListView.swift */; };
+		91BA8AB32CC80DE87B78A5D74FF100FB /* PhotoPreviewViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F69BD291EBC7AE19E85A58C93B3D7C6C /* PhotoPreviewViewController.swift */; };
+		9212753F1021C45ADECF45F07E757EDF /* PreviewLivePhotoViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B6C58294F53AD843AD34D13A3858BD9 /* PreviewLivePhotoViewCell.swift */; };
+		94342C8850574977E263DF2862AE947E /* Core+UILabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7AD4F99DA9E674F45726F07860FF06E /* Core+UILabel.swift */; };
+		9742DCA07F3FBE067EAD8577C265B472 /* PhotoPickerListSwipeSelect.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3234904A05D249A23AEB18C4D84022CE /* PhotoPickerListSwipeSelect.swift */; };
+		9761984C5070AF3EF35336B3F0AD899D /* PickerInteractiveTransition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86E538BB820B2C107EC3CA463B7D2E80 /* PickerInteractiveTransition.swift */; };
+		97D676403745148D164FA186FE430160 /* PhotoPickerSwitchLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AAE163DF92F947EAF4F9974124FACA3 /* PhotoPickerSwitchLayout.swift */; };
+		9810CD4B8395EADB39EC6246462D7D21 /* PhotoPickerLimitCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 171EDB746D15CD56FA10972F35D1C193 /* PhotoPickerLimitCell.swift */; };
+		9810E07EA4626B0BA76964878EB3BF42 /* PhotoPickerNavigationTitle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 215292B619372841A77099B773746D6C /* PhotoPickerNavigationTitle.swift */; };
+		98FBE5316AE3751D92C2E23E7EB69F62 /* PickerResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC3E10FD1552333210295697BF747189 /* PickerResult.swift */; };
+		9DD789F05A31B6529023D65D450E1AEA /* Core+CGFloat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 093BBDBAC64F0243071C9E134C6B0051 /* Core+CGFloat.swift */; };
+		9FF5D166FAD89FA99CA3314B6FE7BF95 /* Picker+PhotoManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42B54A81371D92C9DD9C1345F149FCD4 /* Picker+PhotoManager.swift */; };
+		A09053539A0786A8AFDB5ED32F7791B2 /* PhotoAsset+Equatable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1180FA1B725CA7AC181C1D04120DC406 /* PhotoAsset+Equatable.swift */; };
+		A0989A5383BFE24AB594E5F3024BEEF9 /* PhotoAsset+Editor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0189F81685645E2C40F12DE413B48DC8 /* PhotoAsset+Editor.swift */; };
+		A2F4F7E5520F4F457DCDFF241D1549AF /* PhotoAsset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78CBDDF4F4AAEA9CBC425CDCD13E9122 /* PhotoAsset.swift */; };
+		A333161686C9A4EED3C598ECE93B75B3 /* PhotoToolBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9BCC60D1DB199588D8449F86FC88281 /* PhotoToolBar.swift */; };
+		A601C2A168A71817FAC0C644EF05C834 /* PhotoPickerView+Editor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D91A957ACA71B3A70B444C1898CE0AA /* PhotoPickerView+Editor.swift */; };
+		A7E1DCCB9189F5BE6E23647EA0452AA6 /* SliderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBAE4693082DEA158E5FD87570E20A0E /* SliderView.swift */; };
+		A7E286483242662AC12493FDE77D78E2 /* PhotoAlbumControllerConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F266E20F33F8D0EFE6FBAD833ACC9D7 /* PhotoAlbumControllerConfiguration.swift */; };
+		A82FF37A503FB4858B66B072F0D48A79 /* PhotoPickerListFectchCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D2398CA6AE56EC1B2CDE64A7C03A873 /* PhotoPickerListFectchCell.swift */; };
+		A8C131E3929F9B82CA2AFDE24668ECD0 /* ArrowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EFCDC1C219D03F133C3CAB0C8AF6B34 /* ArrowView.swift */; };
+		A90C8990B9C5CACC4E7986D3ECA44921 /* PhotoPickerView+Cell.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB871810982B6D54B8DB84E56F278052 /* PhotoPickerView+Cell.swift */; };
+		A99F6A55864B591F66E2A07CBFBF1EDD /* Core+URL.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5129A2E1D048448ADE90ADD1A449796 /* Core+URL.swift */; };
+		A9AAC478A54D6897176850E1CD8EAD4C /* PhotoPreviewViewController+SelectBox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2678AF6E24289F1C4B5548DC0EB88FC9 /* PhotoPreviewViewController+SelectBox.swift */; };
+		AB923184DA7A27166E0BE5BFD8ABB5E3 /* Pods-HXPhotoPickerExample-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 32E002366122BD19E6636D7A82F29F73 /* Pods-HXPhotoPickerExample-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		ABD8CB9EAA97F29E70B1E330C3DCA57B /* VideoPlaySliderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA4AAD1AF772F5EAEBA30AFD8F9DCE54 /* VideoPlaySliderView.swift */; };
+		AC029ED3BAA0BF5F09A8D5EBB91A19E3 /* Picker+Array.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25EDCBEDE15E8374B25D160F72E004E4 /* Picker+Array.swift */; };
+		AC340D354482EB209FD2BF313DF54687 /* PhotoDebugLogsConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 385428DD84821280089242509F23F79D /* PhotoDebugLogsConfig.swift */; };
+		AC84E882A9097725B55313C255A5073A /* AssetManager+AVAsset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82AAEDE789C1656AE9F4AE4EE8FF2083 /* AssetManager+AVAsset.swift */; };
+		B00B962C0B9F147719BBBDFA52805E1A /* Picker+PhotoAsset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13FA6965F96BF88F2B9C1509E3018706 /* Picker+PhotoAsset.swift */; };
+		B053D3AA018C81D844585AA635CA308D /* PhotoPermissionPromptView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6003F885778631528C523B2697166DF0 /* PhotoPermissionPromptView.swift */; };
+		B0ED7D47F5AD0476D376DBCADA624E57 /* PhotoPickerListAssets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D6817AAAF08E7D746FED4EB00546D59 /* PhotoPickerListAssets.swift */; };
+		B0EF5AFDFD3F0324B44A6C29BDD67E21 /* PhotoPreviewContentPhotoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DF6A682FCC408CB90A0F0F9725F6B35 /* PhotoPreviewContentPhotoView.swift */; };
+		B107F63D697642BD1D9D77DAD0E25EB3 /* PhotoPickerListCollectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33471D4DBD43FDA63691A9154568F1A7 /* PhotoPickerListCollectionView.swift */; };
+		B58B4ABBD20754EB2D47B3E903499584 /* LanguageType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8892E344C38A2504B3C254FB5FE94C03 /* LanguageType.swift */; };
+		B619771DE7E39F51A19E6B2B67693605 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 36A40A4132BAAA6ECA9020806AA973BF /* UIKit.framework */; };
+		B693E1CC1D408C8E5460CC7AD045E654 /* Core+LayerRTLFrame.swift in Sources */ = {isa = PBXBuildFile; fileRef = A894474F938F12248F1FBD705B6D741A /* Core+LayerRTLFrame.swift */; };
+		B6F0E572B8BA81AE89D26CDFC53D56A2 /* PhotoPreviewContentViewProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C13FDFE4956443E3B4D0E06ADC38EF5 /* PhotoPreviewContentViewProtocol.swift */; };
+		B70E077FACBA2987988AF58B8556DB11 /* PhotoPickerFilterViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 595497FE6470927FBE39F9F5104D2E53 /* PhotoPickerFilterViewController.swift */; };
+		B90AAD270CC79BA74F843688A3106F57 /* PhotoPickerViewController+PhotoList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FF250DA9FF9C7FF1313C19F79ABA414 /* PhotoPickerViewController+PhotoList.swift */; };
+		B9EE6FED1EF9DA9D8CDABB39BEC5B114 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CA0FA23181E1B0F518C7A51B4343E598 /* Foundation.framework */; };
+		BA0FC661AE7877816986DDA6A9E475B8 /* PickerCameraViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05C27CCA87F88B9447B3D2CCC6248B00 /* PickerCameraViewCell.swift */; };
+		BA7995177056D8F0E7D2FE0CA7840CD6 /* PreviewViewConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF2C3BBFA33E6CECF8104FD180172A20 /* PreviewViewConfiguration.swift */; };
+		BAF1AD2B2877CB955B5CC5BAB052A748 /* Core+UIApplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = 263A9B043BF0C1E07313F38799CF5F84 /* Core+UIApplication.swift */; };
+		BBAAFC76E7F87E21519F580673092954 /* PhotoAssetCollection.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1D4668DCABB1432E0E657B509C888B5 /* PhotoAssetCollection.swift */; };
+		BC253CFF6477A24773A05B6861B3CFB9 /* PhotoPickerFilterItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE20F250FB7CDBE09087BF058E84A863 /* PhotoPickerFilterItemView.swift */; };
+		BCC3AEB7CC0790A28D0C276D247CCB3A /* Photos.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6955F08988CC12E37BD1F81EEC8989F0 /* Photos.framework */; };
+		BFA1F3499C46EA4F2A893AF90AC2460D /* ImageViewConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC4BE198B105802D5BCCFCF7A4EF60DD /* ImageViewConfig.swift */; };
+		C11136AE4862768E9528BB527C73A7CC /* AssetURLResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E2C926F15BB0275CDDAA84668D2A58A /* AssetURLResult.swift */; };
+		C1B00DDBBA8445C3E2885C6D26B7C932 /* Core+Dictionary.swift in Sources */ = {isa = PBXBuildFile; fileRef = B38BB668D3B9C17CD2230F27C6D4A338 /* Core+Dictionary.swift */; };
+		C2600644179C322E87BD070BFAF9E1A6 /* Core+UIDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27CFFEDDB103B7459C2ABA7CE8983631 /* Core+UIDevice.swift */; };
+		C344579A014645571D5F5A4F3826BCD5 /* PhotoBaseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF0F8612D9B412D884CF0371142DACF6 /* PhotoBaseViewController.swift */; };
+		C37C0BDCB48086B3CE3EB35128655FEC /* PhotoListConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = E21AEE130F77AE7FCC12FDD80AFD8AFC /* PhotoListConfiguration.swift */; };
+		C3BAC77B645B4A706BDDA048AB54AA79 /* AssetManager+LivePhoto.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D9779E161C58A7F04518DBD1FF5DA87 /* AssetManager+LivePhoto.swift */; };
+		C3D3EB17144931EB86B01D54283A8AE6 /* Core+UIViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 080958A1E66A91A7489672C698D2583A /* Core+UIViewController.swift */; };
+		C44914F1EB3F95B700C1FE67221EE23C /* EmptyViewConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9929DFA1EC1502BBA38725F28CA36661 /* EmptyViewConfiguration.swift */; };
+		C597D8663148AD36801AEE00A3E232E3 /* PhotoPickerViewController+Editor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F7B01D7C0067713D591783709D2F432 /* PhotoPickerViewController+Editor.swift */; };
+		C5986D24644BFA95BEE5E3526518D475 /* PickerTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE4CB1EEB82E008DB6E6B92CDEF6C063 /* PickerTypes.swift */; };
+		C62CEFCF0CA3F6A5CA0D4BBA1195EB00 /* PhotoPreviewVideoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D51725AC7777E7416CC1A12530C02F32 /* PhotoPreviewVideoView.swift */; };
+		CAB0F6CCA4088D8E6770C1F1AB5A3D1C /* PhotoPreviewViewController+Editor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86EE09BEC93E5A801E0AB7198F84DA45 /* PhotoPreviewViewController+Editor.swift */; };
+		CC5E5B6363216B888CA3E2FB0AD1FCFD /* PhotoPickerDataStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56A33FC9B98E71AA5FDAB76035EA373C /* PhotoPickerDataStatus.swift */; };
+		CC7C6366890FA99CB1E66B6D8511E4FC /* PhotoAlbumCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 514FFE79902542019DF5294C4D14C27D /* PhotoAlbumCollectionViewCell.swift */; };
+		CE15E728B008B51A78BF78E7F0A7FF09 /* SystemCameraViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4C49CB1EA3B09347E2ADAFC04FF6A16 /* SystemCameraViewController.swift */; };
+		CF0838E8475C3D917CB8CCD1DE9D6B8F /* PhotoPickerControllerProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D314E26481D830ED5461E851BE6CF16 /* PhotoPickerControllerProtocol.swift */; };
+		D2483A2032679770B8CE2B9FD292BBB3 /* Core+UITableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3605132548866ECCF20CE0B08994D32 /* Core+UITableView.swift */; };
+		D30AC11B283F9C93CD18FBF7061738A5 /* AssetManager+ImageData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C0696FF519FC0F2A6A1BF002808187E /* AssetManager+ImageData.swift */; };
+		D352F1CB68B76D37A3E06ED1CA6DFC2D /* PhotoPreviewSelectedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E0F67805B4AC74573F575F24DEFD2A0 /* PhotoPreviewSelectedView.swift */; };
+		D46C4F5291427EC540A2AC09C0BDB25E /* PhotoPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D23567CDDA446D2D32714AED76C83C2B /* PhotoPickerView.swift */; };
+		D51D843D8CE2A3B6C6CE31BB79049436 /* PhotoLoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49846F37FD050E1237A50A9361DF6BCB /* PhotoLoadingView.swift */; };
+		D5CC3325113AFEF8935FB887082F114B /* PhotoPickerControllerInteractiveAnimator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9B32CA6E39676C6DEC129159C03BA31 /* PhotoPickerControllerInteractiveAnimator.swift */; };
+		D658BBE281939537DB2D7E8D1F04A2C3 /* PhotoAsset+URL.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FBC8C0D4F92DA5F5142A08D8D13405D /* PhotoAsset+URL.swift */; };
+		D8E4580DE308FDFDB7E662F714F99C2F /* PhotoManager+Download.swift in Sources */ = {isa = PBXBuildFile; fileRef = 901E7DF89E3F343750DEC0D4AE196889 /* PhotoManager+Download.swift */; };
+		DA560E349C6A874D1AAE66C7D95FB0C9 /* PhotoPanGestureRecognizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F72BABC52B17E23E1A4C93D5AE1A349D /* PhotoPanGestureRecognizer.swift */; };
+		DB276CB0BC647E3C9327A198C1854A07 /* PhotoAlbumController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61D5D6148ACCCC63D84E8A462E31CBF3 /* PhotoAlbumController.swift */; };
+		DD5AD21E115B748C1123B5F2268378C8 /* AssetManager+ImageURL.swift in Sources */ = {isa = PBXBuildFile; fileRef = 989CE71C7539E99FD0B4F139372C435C /* AssetManager+ImageURL.swift */; };
+		DE20993482B0F9C830BEA5ECFCD24993 /* PhotoPickerBaseViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03413F966C0459DCCC593AEAB6C02B3F /* PhotoPickerBaseViewCell.swift */; };
+		DF783CC211CEB2B123FD917F674B5E5A /* AlbumSectionHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159A5B027900337CBA461264A3475550 /* AlbumSectionHeaderView.swift */; };
+		DF7D71256E02D2319FD08205354B0574 /* TextManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03A06F926EDA90E748A54470A904CF61 /* TextManager.swift */; };
+		DF84FF6DD787C5865C1B871314AB16CB /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 23A8A68CB73CB06A2C259BB42E82A95F /* PrivacyInfo.xcprivacy */; };
+		DFA0FF4CE65775D7045D82F1503F1C14 /* Picker+UIImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EABAA43EE94D1622C30E03E83DA952BD /* Picker+UIImageView.swift */; };
+		E0AC5C5B7910743269ABC92ED8CC4E8C /* PhotoBrowserAnimationTransitioning.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A8806BC3A70194926927691B2355D04 /* PhotoBrowserAnimationTransitioning.swift */; };
+		E14998C8B38477D4DAEFA94C6DA268CC /* PhotoPickerViewProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07749E82DC6B637054259E06E1B5AB9E /* PhotoPickerViewProtocol.swift */; };
+		E1DE7EA4CCD88419A4203774953BCE60 /* PhotoPickerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 638BF78720A4931A827B930D51A7F487 /* PhotoPickerViewController.swift */; };
+		E3513C83594944061ACA294248ED11AF /* PhotoPickerView+CollectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6DD3BDA7F9131DA29F46A0D81A13196 /* PhotoPickerView+CollectionView.swift */; };
+		E3A5D5B45F01BEF8D7CB6C2CF809F5CC /* AlbumViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A1ADBC49FBB2D34991D82F94D3AC273 /* AlbumViewCell.swift */; };
+		E3F55D840D21B53B011B6E31E783B21F /* ImageResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1417973CD1462D5751BF4BEA82B39D5E /* ImageResource.swift */; };
+		E4199618113EBABF13F7AED5E3A52F51 /* AssetManager+LivePhotoURL.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98FA8D41A55B87632ECE49F77FE0E874 /* AssetManager+LivePhotoURL.swift */; };
+		E6475AB53DCC71915F26BE522F26A8C7 /* PhotoPickerController+PHPhotoLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2141539B3C0EBC1F49CD6B3762CA5703 /* PhotoPickerController+PHPhotoLibrary.swift */; };
+		E66181AC9C8BEE847CDF5AA304F15E51 /* Picker+PHAssetCollection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0497271D5D5F6180D99BCE7A6B6DE101 /* Picker+PHAssetCollection.swift */; };
+		E69011D794EF73D7B16FD3E4536FDB2E /* PhotoFetchAssetCollection.swift in Sources */ = {isa = PBXBuildFile; fileRef = C38E6383B2E7A60124977287F217EF3C /* PhotoFetchAssetCollection.swift */; };
+		E7401C9B64E9E326C386C03B943C608B /* Picker+PHAsset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EBBE0A6BB7C3CC6F1864AA97DAA70CB /* Picker+PHAsset.swift */; };
+		E88F96BC29680A1C30EB74F98AA1252A /* Core+NSObject.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27E7850B67BAE0D08B22F77F344D8D2B /* Core+NSObject.swift */; };
+		E9139ADD8694248F5B75766414E03E88 /* PreviewPhotoViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 628580CEAD0477046B93D34B618FFD46 /* PreviewPhotoViewCell.swift */; };
+		E9293C6EB0F627F73618A601696303B2 /* Core+UIView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBFE60198B0CC5405E128FA5E7D9D49F /* Core+UIView.swift */; };
+		EA456E59D8D63D7CA2DE81520138B015 /* PhotoHUDProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC7C053143475BA2D44A2DACC39C5A27 /* PhotoHUDProtocol.swift */; };
+		EBB9E080D9387ABF0608773958ACD7F6 /* AssetSaveUtil.swift in Sources */ = {isa = PBXBuildFile; fileRef = B583A98D0AD49D664037F6303063233B /* AssetSaveUtil.swift */; };
+		EBD1FF3B318A794655BF5FDF75F286B9 /* AlbumGlassTitleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2C7CF7A4A0E028359E89214250265A /* AlbumGlassTitleView.swift */; };
+		EC143B221443827B9731FB2A77125B6E /* PhotoPickerController+PickerData.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5DC8FFA3008D62F482403AC5733CD51 /* PhotoPickerController+PickerData.swift */; };
+		EC501CD48A0F4B9E94B4E613608FFC42 /* PhotoDeniedAuthorization.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6F45A38F05E7905FF418D27AD45AE3E /* PhotoDeniedAuthorization.swift */; };
+		ED26A49AFF05258017698CBC5C38C8F6 /* AssetPermissionsUtil.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7D2B5E953071533BBA18AFAFA080CD3 /* AssetPermissionsUtil.swift */; };
+		EDC0AC09881EF268EBF6D29022708FBD /* PhotoBrowserInteractiveAnimator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D5B730266A12B1A0FB77179873257E6 /* PhotoBrowserInteractiveAnimator.swift */; };
+		EDD3B05DD62EE3B75F4197B0C0D44D8A /* PickerBottomViewConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4150144FB4BCBFDED788B0B5C6C4A0B /* PickerBottomViewConfiguration.swift */; };
+		EE169D28D638D901BE6E705D97F0A63D /* PhotoTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70CE2E2780035A9CCE8C3D3CEB104E83 /* PhotoTools.swift */; };
+		EFD027A299EDD21899AEC1E931E1B923 /* PhotoTools+Alert.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81F8EF6903B3F73A7B869A3385725716 /* PhotoTools+Alert.swift */; };
+		EFE277EBC8A86A96EB03BF4C68D906A6 /* Picker+Int.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C2325D3D9A329D2C9FD467FF0BB2518 /* Picker+Int.swift */; };
+		F05072618FE1E5D76ABECD8A08DB92A6 /* PhotoPickerListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 202B18E152FD6A94DC63ED889B5135A5 /* PhotoPickerListViewController.swift */; };
+		F087894465D0105BA25DD4B806DD8499 /* ProgressCricleJoinView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D834754E64766CAD5829B2FCD38266C /* ProgressCricleJoinView.swift */; };
+		F3C3AA4B6E674997DF72ACCC9FF9E833 /* HXBaseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 468E17524E837EEBB9EC1AE8A505C51E /* HXBaseViewController.swift */; };
+		F4B864F501B57F467019B24BA12424B6 /* PhotoAlbumViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC24D8D1EB5F962F74A46013026FC1A9 /* PhotoAlbumViewCell.swift */; };
+		F5552590062AD4AEB3D8ACAAC5660BD3 /* Core+UIImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1D16647CF1BE529AB127F3C86F9151 /* Core+UIImageView.swift */; };
+		F6EDAD3E208CA23B750C2F06DC802D83 /* HXPhotoPicker-HXPhotoPicker_Privacy in Resources */ = {isa = PBXBuildFile; fileRef = 07FCAF745F3EEC27684AB03948F3A3EE /* HXPhotoPicker-HXPhotoPicker_Privacy */; };
+		F8683C239A42BA0AA851EED9C449D262 /* PhotoAsset+Video.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52C0A352EB2E50A7199DDC67B1A016CB /* PhotoAsset+Video.swift */; };
+		FB4A4679C35F8DE387A56B063323D843 /* AppearanceStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C13AF082A6634A56093095DFA4C01B1 /* AppearanceStyle.swift */; };
+		FC911138341FFF0A809AB292A9EE9277 /* AlbumTitleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED9E29B18072A5FEDCEAF411B7368D70 /* AlbumTitleView.swift */; };
+		FCA42B7A92217CFACDD1A94D7C1F390A /* HXPhotoPicker-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 61BAE04E1C6CFBC91EBDEF6DE27BED08 /* HXPhotoPicker-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		FCBD89E796E0FC12F1A54EDC07FAB92D /* PhotoAlbumHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C1FAD5B342A04B9CF4C12AF853541A7 /* PhotoAlbumHeaderView.swift */; };
+		FED4F92101BF29BA05339EB014CBAAB6 /* PhotoNavigationItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = E96B1B022736F0209EB0E687D8C13453 /* PhotoNavigationItem.swift */; };
+		FF8A42B71521AD753622D380807D4464 /* PhotoPickerView+Preview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BBE6CA1BE45A81720E2B6A64C7ED7A8 /* PhotoPickerView+Preview.swift */; };
+		FFCED2AD73E3100C201D05BB142F9CCF /* AssetManager+Image.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6792F2577E5040F131D49093857B3A27 /* AssetManager+Image.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0C2D1FDC81B8B26601E106D3BCBAEF99 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F8051AA643C524FA4E210DD0E6E62332;
+			remoteInfo = HXPhotoPicker;
+		};
+		CE9FEFCF66E372756C1523C4EFE8C88D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4A04CD391AA4051BA344312125D5AAD5;
+			remoteInfo = "HXPhotoPicker-HXPhotoPicker_Privacy";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0189F81685645E2C40F12DE413B48DC8 /* PhotoAsset+Editor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoAsset+Editor.swift"; sourceTree = "<group>"; };
+		020F6583480E4355E569E0909AD46925 /* Pods-SwiftUIExample-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SwiftUIExample-dummy.m"; sourceTree = "<group>"; };
+		02E7147C3417C0D7DD683BB1D04E293B /* PickerTransition.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PickerTransition.swift; sourceTree = "<group>"; };
+		03413F966C0459DCCC593AEAB6C02B3F /* PhotoPickerBaseViewCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerBaseViewCell.swift; sourceTree = "<group>"; };
+		03A06F926EDA90E748A54470A904CF61 /* TextManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TextManager.swift; sourceTree = "<group>"; };
+		04231EAE2616F52F5F67DA4AE562DF66 /* PhotoPickerView+Asset.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPickerView+Asset.swift"; sourceTree = "<group>"; };
+		048B6E86C78CC20DF44F24829B750153 /* PhotoAsset+Network.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoAsset+Network.swift"; sourceTree = "<group>"; };
+		0497271D5D5F6180D99BCE7A6B6DE101 /* Picker+PHAssetCollection.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Picker+PHAssetCollection.swift"; sourceTree = "<group>"; };
+		05C27CCA87F88B9447B3D2CCC6248B00 /* PickerCameraViewCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PickerCameraViewCell.swift; sourceTree = "<group>"; };
+		07749E82DC6B637054259E06E1B5AB9E /* PhotoPickerViewProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerViewProtocol.swift; sourceTree = "<group>"; };
+		07FCAF745F3EEC27684AB03948F3A3EE /* HXPhotoPicker-HXPhotoPicker_Privacy */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "HXPhotoPicker-HXPhotoPicker_Privacy"; path = HXPhotoPicker_Privacy.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		080958A1E66A91A7489672C698D2583A /* Core+UIViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+UIViewController.swift"; sourceTree = "<group>"; };
+		08FE4D32454B49E33A99A0B75DE1CE7B /* PhotoBrowserAnimator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoBrowserAnimator.swift; sourceTree = "<group>"; };
+		093BBDBAC64F0243071C9E134C6B0051 /* Core+CGFloat.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+CGFloat.swift"; sourceTree = "<group>"; };
+		09402F6CEB7D647271AE78F6C977D436 /* PhotoPickerSelectableViewCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerSelectableViewCell.swift; sourceTree = "<group>"; };
+		0A534EFF9F20C002918C9571F79DEC9F /* Pods-HXPhotoPickerExample.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-HXPhotoPickerExample.modulemap"; sourceTree = "<group>"; };
+		0B36ACFC95AE03AFAEE8C63C36955FE4 /* IndicatorType.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IndicatorType.swift; sourceTree = "<group>"; };
+		0C13FDFE4956443E3B4D0E06ADC38EF5 /* PhotoPreviewContentViewProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPreviewContentViewProtocol.swift; sourceTree = "<group>"; };
+		0D834754E64766CAD5829B2FCD38266C /* ProgressCricleJoinView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProgressCricleJoinView.swift; sourceTree = "<group>"; };
+		0DE8866189A3C1CF34F70A72FCEA1BAC /* CustomLanguage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CustomLanguage.swift; sourceTree = "<group>"; };
+		1180FA1B725CA7AC181C1D04120DC406 /* PhotoAsset+Equatable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoAsset+Equatable.swift"; sourceTree = "<group>"; };
+		13BE5588CA2D09A80330D0627B306675 /* PhotoPeekViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPeekViewController.swift; sourceTree = "<group>"; };
+		13FA6965F96BF88F2B9C1509E3018706 /* Picker+PhotoAsset.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Picker+PhotoAsset.swift"; sourceTree = "<group>"; };
+		1417973CD1462D5751BF4BEA82B39D5E /* ImageResource.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ImageResource.swift; sourceTree = "<group>"; };
+		147B9A3716F5B738C546CD7DD3F333D2 /* Picker+PhotoTools.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Picker+PhotoTools.swift"; sourceTree = "<group>"; };
+		159A5B027900337CBA461264A3475550 /* AlbumSectionHeaderView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AlbumSectionHeaderView.swift; sourceTree = "<group>"; };
+		171EDB746D15CD56FA10972F35D1C193 /* PhotoPickerLimitCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerLimitCell.swift; sourceTree = "<group>"; };
+		1BBE6CA1BE45A81720E2B6A64C7ED7A8 /* PhotoPickerView+Preview.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPickerView+Preview.swift"; sourceTree = "<group>"; };
+		1BF390B534FEF51F95AA1AF976D9B57D /* PhotoPickerViewController+Toolbar.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPickerViewController+Toolbar.swift"; sourceTree = "<group>"; };
+		1C22516CFA03B3CC3B94EC12262814AA /* PickerConfiguration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PickerConfiguration.swift; sourceTree = "<group>"; };
+		1EDCDCBEBE90B1CE7F972992396F2034 /* Core+UIColor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+UIColor.swift"; sourceTree = "<group>"; };
+		1F44B1318D0AF314EEA6E387D3A302EC /* ImageContentType.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ImageContentType.swift; sourceTree = "<group>"; };
+		202B18E152FD6A94DC63ED889B5135A5 /* PhotoPickerListViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerListViewController.swift; sourceTree = "<group>"; };
+		2141539B3C0EBC1F49CD6B3762CA5703 /* PhotoPickerController+PHPhotoLibrary.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPickerController+PHPhotoLibrary.swift"; sourceTree = "<group>"; };
+		215292B619372841A77099B773746D6C /* PhotoPickerNavigationTitle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerNavigationTitle.swift; sourceTree = "<group>"; };
+		216F1B47901C81BE921270F23E812989 /* PhotoBrowserInteractiveTransition.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoBrowserInteractiveTransition.swift; sourceTree = "<group>"; };
+		221136DB706CCAF7382DD56727BE5FAE /* PhotoPickerFinishItemView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerFinishItemView.swift; sourceTree = "<group>"; };
+		22372F634520E2A8191A27967DFD52E4 /* Core+Data.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+Data.swift"; sourceTree = "<group>"; };
+		22910B486A52F74B5F09BE2304F7C355 /* PhotoPickerControllerAnimator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerControllerAnimator.swift; sourceTree = "<group>"; };
+		22D7C57922BDBE15592FB51156B26E8A /* PhotoPreviewViewController+NavigationController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPreviewViewController+NavigationController.swift"; sourceTree = "<group>"; };
+		232837951C5BC6EBE2733F9CA689877B /* Pods-HXPhotoPickerExample-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-HXPhotoPickerExample-acknowledgements.plist"; sourceTree = "<group>"; };
+		23A8A68CB73CB06A2C259BB42E82A95F /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = Sources/HXPhotoPicker/Resources/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		24DDD4A0849B06C0942057220E1E81B2 /* HXPhotoPicker */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = HXPhotoPicker; path = HXPhotoPicker.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		25EDCBEDE15E8374B25D160F72E004E4 /* Picker+Array.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Picker+Array.swift"; sourceTree = "<group>"; };
+		263A9B043BF0C1E07313F38799CF5F84 /* Core+UIApplication.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+UIApplication.swift"; sourceTree = "<group>"; };
+		26410C753A0857EE4F2B3BB3FCCE5E1C /* PhotoPickerViewController+Preview.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPickerViewController+Preview.swift"; sourceTree = "<group>"; };
+		2678AF6E24289F1C4B5548DC0EB88FC9 /* PhotoPreviewViewController+SelectBox.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPreviewViewController+SelectBox.swift"; sourceTree = "<group>"; };
+		26BB14ED40EDB147BFED0178DE2E163D /* HXPhotoPicker-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "HXPhotoPicker-Info.plist"; sourceTree = "<group>"; };
+		27CFFEDDB103B7459C2ABA7CE8983631 /* Core+UIDevice.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+UIDevice.swift"; sourceTree = "<group>"; };
+		27E7850B67BAE0D08B22F77F344D8D2B /* Core+NSObject.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+NSObject.swift"; sourceTree = "<group>"; };
+		2ACAE37069D4BB41E6E12B4EBD27041A /* AlbumListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AlbumListView.swift; sourceTree = "<group>"; };
+		2BCA800615636DE695B7D6C9ACFFFD11 /* LivePhotoError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LivePhotoError.swift; sourceTree = "<group>"; };
+		2C0696FF519FC0F2A6A1BF002808187E /* AssetManager+ImageData.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "AssetManager+ImageData.swift"; sourceTree = "<group>"; };
+		2CCE884AA86C45892EB002E838B51AC3 /* ProgressIndefiniteView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProgressIndefiniteView.swift; sourceTree = "<group>"; };
+		2D5B730266A12B1A0FB77179873257E6 /* PhotoBrowserInteractiveAnimator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoBrowserInteractiveAnimator.swift; sourceTree = "<group>"; };
+		2D91A957ACA71B3A70B444C1898CE0AA /* PhotoPickerView+Editor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPickerView+Editor.swift"; sourceTree = "<group>"; };
+		2E0F67805B4AC74573F575F24DEFD2A0 /* PhotoPreviewSelectedView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPreviewSelectedView.swift; sourceTree = "<group>"; };
+		2EF5577155B58CA9BA6A56D630D158F4 /* Pods-SwiftUIExample-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SwiftUIExample-Info.plist"; sourceTree = "<group>"; };
+		2F5F82E6BA632061D8C84491D1CD9788 /* PhotoAsset+Codable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoAsset+Codable.swift"; sourceTree = "<group>"; };
+		2F7B01D7C0067713D591783709D2F432 /* PhotoPickerViewController+Editor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPickerViewController+Editor.swift"; sourceTree = "<group>"; };
+		2FBC8C0D4F92DA5F5142A08D8D13405D /* PhotoAsset+URL.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoAsset+URL.swift"; sourceTree = "<group>"; };
+		2FF250DA9FF9C7FF1313C19F79ABA414 /* PhotoPickerViewController+PhotoList.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPickerViewController+PhotoList.swift"; sourceTree = "<group>"; };
+		3234904A05D249A23AEB18C4D84022CE /* PhotoPickerListSwipeSelect.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerListSwipeSelect.swift; sourceTree = "<group>"; };
+		32E002366122BD19E6636D7A82F29F73 /* Pods-HXPhotoPickerExample-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-HXPhotoPickerExample-umbrella.h"; sourceTree = "<group>"; };
+		33471D4DBD43FDA63691A9154568F1A7 /* PhotoPickerListCollectionView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerListCollectionView.swift; sourceTree = "<group>"; };
+		364B2DBB99CDFB90CDD69044BEF5F895 /* PhotoTools+File.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoTools+File.swift"; sourceTree = "<group>"; };
+		36A40A4132BAAA6ECA9020806AA973BF /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/UIKit.framework; sourceTree = DEVELOPER_DIR; };
+		37343D720C5EA4BB581D561163EE6128 /* PhotoAlbumList.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoAlbumList.swift; sourceTree = "<group>"; };
+		385428DD84821280089242509F23F79D /* PhotoDebugLogsConfig.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoDebugLogsConfig.swift; sourceTree = "<group>"; };
+		389B4A595E0CA606A3B9F2F4176CE5AD /* PhotoAsset+Local.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoAsset+Local.swift"; sourceTree = "<group>"; };
+		38D1A42BC3A247009D066FAF7965C82A /* Core+UIImage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+UIImage.swift"; sourceTree = "<group>"; };
+		39D3E958BEE1D734DD0A9180882CB1CB /* PlayButton.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PlayButton.swift; sourceTree = "<group>"; };
+		3A7F8AFA9CBE2D99E78F688C303B1F18 /* CaptureVideoPreviewView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CaptureVideoPreviewView.swift; sourceTree = "<group>"; };
+		3B1D16647CF1BE529AB127F3C86F9151 /* Core+UIImageView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+UIImageView.swift"; sourceTree = "<group>"; };
+		3B23EA61604C1FB7B3393C962208A5CA /* PhotoFetchData.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoFetchData.swift; sourceTree = "<group>"; };
+		3B2CD5B17372F5EFF37DF1550CE60D38 /* PhotoPickerControllerInteractiveTransition.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerControllerInteractiveTransition.swift; sourceTree = "<group>"; };
+		3BE01F529DC3BC396D57A9519D778763 /* HXPhotoPicker.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = HXPhotoPicker.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		3CDA2A443FB82968D47230F980ADB304 /* AssetManager+AVAssetExportSession.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "AssetManager+AVAssetExportSession.swift"; sourceTree = "<group>"; };
+		3F991DB34E394B2537E8FDC4E61F992D /* PhotoPreviewViewControllerProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPreviewViewControllerProtocol.swift; sourceTree = "<group>"; };
+		40BAE5F99A1F56F5D387DE56748A7607 /* HXPhotoPicker.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = HXPhotoPicker.bundle; path = Sources/HXPhotoPicker/Resources/HXPhotoPicker.bundle; sourceTree = "<group>"; };
+		41D728F603F1DC8BDE4E64BEF501D3F4 /* ProgressImageView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProgressImageView.swift; sourceTree = "<group>"; };
+		42719DD9BD1EEA2CD9B069D4A0104FEE /* PhotoAsset+FileSize.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoAsset+FileSize.swift"; sourceTree = "<group>"; };
+		42A13E0B3BDF4DFD556BC5C481742CAF /* HXTableView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HXTableView.swift; sourceTree = "<group>"; };
+		42B54A81371D92C9DD9C1345F149FCD4 /* Picker+PhotoManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Picker+PhotoManager.swift"; sourceTree = "<group>"; };
+		447C311F8F957CF3EAE1AD31CBD8650F /* PhotoPreviewViewController+CollectionView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPreviewViewController+CollectionView.swift"; sourceTree = "<group>"; };
+		468E17524E837EEBB9EC1AE8A505C51E /* HXBaseViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HXBaseViewController.swift; sourceTree = "<group>"; };
+		46B031358463A9FFE77A68D7EB4F33A3 /* EmptyView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EmptyView.swift; sourceTree = "<group>"; };
+		49846F37FD050E1237A50A9361DF6BCB /* PhotoLoadingView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoLoadingView.swift; sourceTree = "<group>"; };
+		4A5AFEF1B5F8AD489A78CAEFA264EC2B /* Core+String.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+String.swift"; sourceTree = "<group>"; };
+		4EBBE0A6BB7C3CC6F1864AA97DAA70CB /* Picker+PHAsset.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Picker+PHAsset.swift"; sourceTree = "<group>"; };
+		514FFE79902542019DF5294C4D14C27D /* PhotoAlbumCollectionViewCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoAlbumCollectionViewCell.swift; sourceTree = "<group>"; };
+		521CD26A228D1E6726741353CCBBE3A6 /* VideoPlayerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = VideoPlayerView.swift; sourceTree = "<group>"; };
+		52C0A352EB2E50A7199DDC67B1A016CB /* PhotoAsset+Video.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoAsset+Video.swift"; sourceTree = "<group>"; };
+		53DE6FC5633D8B741FF1F3C373099269 /* Pods-SwiftUIExample-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SwiftUIExample-acknowledgements.plist"; sourceTree = "<group>"; };
+		54645E0A7532A357ABCC9FC9B934122F /* SelectBoxView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SelectBoxView.swift; sourceTree = "<group>"; };
+		56924C5C8362216DD4BA2C5A5306FDC9 /* Pods-SwiftUIExample-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SwiftUIExample-acknowledgements.markdown"; sourceTree = "<group>"; };
+		56A33FC9B98E71AA5FDAB76035EA373C /* PhotoPickerDataStatus.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerDataStatus.swift; sourceTree = "<group>"; };
+		57E1641D9E661475788C6FE270CFAE0D /* PhotoPickerController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerController.swift; sourceTree = "<group>"; };
+		595497FE6470927FBE39F9F5104D2E53 /* PhotoPickerFilterViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerFilterViewController.swift; sourceTree = "<group>"; };
+		5BC52E0386313479EFA0C0F37C489D5F /* AlbumListConfiguration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AlbumListConfiguration.swift; sourceTree = "<group>"; };
+		5C2325D3D9A329D2C9FD467FF0BB2518 /* Picker+Int.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Picker+Int.swift"; sourceTree = "<group>"; };
+		5EFCDC1C219D03F133C3CAB0C8AF6B34 /* ArrowView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ArrowView.swift; sourceTree = "<group>"; };
+		5F3FB71618FCAD1CC240970DC52C9C30 /* PreviewVideoViewCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PreviewVideoViewCell.swift; sourceTree = "<group>"; };
+		5F6C962CBB68BA1EF96C2331EC0B3343 /* HXPhotoPicker.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = HXPhotoPicker.modulemap; sourceTree = "<group>"; };
+		5FCE747BF2763B9E8D7F10DC2FB18284 /* PhotoThumbnailView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoThumbnailView.swift; sourceTree = "<group>"; };
+		6003F885778631528C523B2697166DF0 /* PhotoPermissionPromptView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPermissionPromptView.swift; sourceTree = "<group>"; };
+		61BAE04E1C6CFBC91EBDEF6DE27BED08 /* HXPhotoPicker-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "HXPhotoPicker-umbrella.h"; sourceTree = "<group>"; };
+		61D5D6148ACCCC63D84E8A462E31CBF3 /* PhotoAlbumController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoAlbumController.swift; sourceTree = "<group>"; };
+		628580CEAD0477046B93D34B618FFD46 /* PreviewPhotoViewCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PreviewPhotoViewCell.swift; sourceTree = "<group>"; };
+		638BF78720A4931A827B930D51A7F487 /* PhotoPickerViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerViewController.swift; sourceTree = "<group>"; };
+		6792F2577E5040F131D49093857B3A27 /* AssetManager+Image.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "AssetManager+Image.swift"; sourceTree = "<group>"; };
+		6955F08988CC12E37BD1F81EEC8989F0 /* Photos.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Photos.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Photos.framework; sourceTree = DEVELOPER_DIR; };
+		6958D8B6DCEE08DA090DEDB00F5FBEA2 /* Core+CALayer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+CALayer.swift"; sourceTree = "<group>"; };
+		6A968D30ACDE7C5E8DBDBC11BBEC31B4 /* PhotoPickerList.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerList.swift; sourceTree = "<group>"; };
+		6B153E1E5A2DFF7D584B1FCCF2D0356C /* PhotoPickerView+Function.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPickerView+Function.swift"; sourceTree = "<group>"; };
+		6B514247B7EC6ADA33BDE3FD820CE8CB /* ProgressCircleView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProgressCircleView.swift; sourceTree = "<group>"; };
+		6B6C58294F53AD843AD34D13A3858BD9 /* PreviewLivePhotoViewCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PreviewLivePhotoViewCell.swift; sourceTree = "<group>"; };
+		6C2262A676590DF0AE9F6AD1654D905E /* AssetManager+VideoURL.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "AssetManager+VideoURL.swift"; sourceTree = "<group>"; };
+		6D6817AAAF08E7D746FED4EB00546D59 /* PhotoPickerListAssets.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerListAssets.swift; sourceTree = "<group>"; };
+		6D9779E161C58A7F04518DBD1FF5DA87 /* AssetManager+LivePhoto.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "AssetManager+LivePhoto.swift"; sourceTree = "<group>"; };
+		6E198675377DA39CC05583D7032FA950 /* PhotoPickerController+Internal.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPickerController+Internal.swift"; sourceTree = "<group>"; };
+		6EDEA9C1FB96753D88971C5AF9859A9D /* PhotoError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoError.swift; sourceTree = "<group>"; };
+		70B90DB691AA8A0F8054A369EAC03E0A /* Pods-HXPhotoPickerExample-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-HXPhotoPickerExample-dummy.m"; sourceTree = "<group>"; };
+		70CE2E2780035A9CCE8C3D3CEB104E83 /* PhotoTools.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoTools.swift; sourceTree = "<group>"; };
+		73638AC6B30747A8D84F6C913B933835 /* PhotoPickerView+Camera.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPickerView+Camera.swift"; sourceTree = "<group>"; };
+		73D1EA87A62839938C929F7C076E2642 /* PhotoPreviewListViewCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPreviewListViewCell.swift; sourceTree = "<group>"; };
+		74DA2D7E51357080479C6B9E580A85B9 /* HXPhotoPicker-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "HXPhotoPicker-prefix.pch"; sourceTree = "<group>"; };
+		77695630F59D4DF584FD5FEDC67D5B77 /* Pods-HXPhotoPickerExample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-HXPhotoPickerExample.release.xcconfig"; sourceTree = "<group>"; };
+		78CBDDF4F4AAEA9CBC425CDCD13E9122 /* PhotoAsset.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoAsset.swift; sourceTree = "<group>"; };
+		792C7BA7B5B00802D37853B595620817 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		79C5B9CC895C2A9BA7F4E669A951E4A6 /* AlbumViewBaseCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AlbumViewBaseCell.swift; sourceTree = "<group>"; };
+		7A1ADBC49FBB2D34991D82F94D3AC273 /* AlbumViewCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AlbumViewCell.swift; sourceTree = "<group>"; };
+		7A2C7CF7A4A0E028359E89214250265A /* AlbumGlassTitleView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AlbumGlassTitleView.swift; sourceTree = "<group>"; };
+		7AAE163DF92F947EAF4F9974124FACA3 /* PhotoPickerSwitchLayout.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerSwitchLayout.swift; sourceTree = "<group>"; };
+		7C1FAD5B342A04B9CF4C12AF853541A7 /* PhotoAlbumHeaderView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoAlbumHeaderView.swift; sourceTree = "<group>"; };
+		7DBB86181844ED1DB9E7D4272E52750A /* AssetManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AssetManager.swift; sourceTree = "<group>"; };
+		7DE6647F5552A1338B8FFFE5912A4DF8 /* PickerManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PickerManager.swift; sourceTree = "<group>"; };
+		7DF6A682FCC408CB90A0F0F9725F6B35 /* PhotoPreviewContentPhotoView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPreviewContentPhotoView.swift; sourceTree = "<group>"; };
+		7F6D25C01F24236C6B7596EB80CBC214 /* Core+UIViewRTLFrame.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+UIViewRTLFrame.swift"; sourceTree = "<group>"; };
+		80950974FE382CBB56EC408D1E96A278 /* PhotoTools+Camera.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoTools+Camera.swift"; sourceTree = "<group>"; };
+		80D4B6EFBBC366F7FB7979F59449DD0B /* Core+AVAsset.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+AVAsset.swift"; sourceTree = "<group>"; };
+		81F8EF6903B3F73A7B869A3385725716 /* PhotoTools+Alert.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoTools+Alert.swift"; sourceTree = "<group>"; };
+		827F121A4A7E96E1473A13324F99024D /* PhotoPickerBottomNumberView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerBottomNumberView.swift; sourceTree = "<group>"; };
+		82AAEDE789C1656AE9F4AE4EE8FF2083 /* AssetManager+AVAsset.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "AssetManager+AVAsset.swift"; sourceTree = "<group>"; };
+		82C3FCE62F869030FADA518838FB8BED /* ResourceBundle-HXPhotoPicker_Privacy-HXPhotoPicker-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-HXPhotoPicker_Privacy-HXPhotoPicker-Info.plist"; sourceTree = "<group>"; };
+		8370EBC9964691FECB773579F0912474 /* PhotoPickerListConfig.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerListConfig.swift; sourceTree = "<group>"; };
+		837B8E5560EE1B109D6362E92D802B08 /* PhotoListCellConfiguration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoListCellConfiguration.swift; sourceTree = "<group>"; };
+		839D190E5893A5C0B1DACD5BB6D84B0B /* AssetError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AssetError.swift; sourceTree = "<group>"; };
+		83E7797714FC21A62BAF39D5EFF4F169 /* LocalAsset.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LocalAsset.swift; sourceTree = "<group>"; };
+		843530C45C144D2E919C5580EE70B3EB /* PhotoPreviewViewCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPreviewViewCell.swift; sourceTree = "<group>"; };
+		85FF8149199E22273D3FCCE66BF6B7C8 /* Pods-SwiftUIExample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SwiftUIExample.release.xcconfig"; sourceTree = "<group>"; };
+		86C3E1096460DB49E4172FE727E03F93 /* Pods-SwiftUIExample-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SwiftUIExample-umbrella.h"; sourceTree = "<group>"; };
+		86E538BB820B2C107EC3CA463B7D2E80 /* PickerInteractiveTransition.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PickerInteractiveTransition.swift; sourceTree = "<group>"; };
+		86EE09BEC93E5A801E0AB7198F84DA45 /* PhotoPreviewViewController+Editor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPreviewViewController+Editor.swift"; sourceTree = "<group>"; };
+		8730145A6F91A5AEE22C151043F5E8A9 /* Picker+ConfigExtension.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Picker+ConfigExtension.swift"; sourceTree = "<group>"; };
+		886E5C72B5870B327E370CA0ABF8C951 /* PhotoImageCancelItemView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoImageCancelItemView.swift; sourceTree = "<group>"; };
+		8892E344C38A2504B3C254FB5FE94C03 /* LanguageType.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LanguageType.swift; sourceTree = "<group>"; };
+		8A8806BC3A70194926927691B2355D04 /* PhotoBrowserAnimationTransitioning.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoBrowserAnimationTransitioning.swift; sourceTree = "<group>"; };
+		8B2CFB25EAF690366E99DE8FA914E8F0 /* NetworkAsset.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NetworkAsset.swift; sourceTree = "<group>"; };
+		8C13AF082A6634A56093095DFA4C01B1 /* AppearanceStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppearanceStyle.swift; sourceTree = "<group>"; };
+		8D2398CA6AE56EC1B2CDE64A7C03A873 /* PhotoPickerListFectchCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerListFectchCell.swift; sourceTree = "<group>"; };
+		8DF51D230A702BC7854ACDD7740547DF /* Pods-HXPhotoPickerExample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-HXPhotoPickerExample.debug.xcconfig"; sourceTree = "<group>"; };
+		8F266E20F33F8D0EFE6FBAD833ACC9D7 /* PhotoAlbumControllerConfiguration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoAlbumControllerConfiguration.swift; sourceTree = "<group>"; };
+		901E7DF89E3F343750DEC0D4AE196889 /* PhotoManager+Download.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoManager+Download.swift"; sourceTree = "<group>"; };
+		958168EE727366C0CCFF5E22D689FCB6 /* PhotoFetchAsset.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoFetchAsset.swift; sourceTree = "<group>"; };
+		96322E46B2E9C189AC57BDB2B3AEF56B /* PhotoPreviewContentVideoView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPreviewContentVideoView.swift; sourceTree = "<group>"; };
+		989CE71C7539E99FD0B4F139372C435C /* AssetManager+ImageURL.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "AssetManager+ImageURL.swift"; sourceTree = "<group>"; };
+		98FA8D41A55B87632ECE49F77FE0E874 /* AssetManager+LivePhotoURL.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "AssetManager+LivePhotoURL.swift"; sourceTree = "<group>"; };
+		9929DFA1EC1502BBA38725F28CA36661 /* EmptyViewConfiguration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EmptyViewConfiguration.swift; sourceTree = "<group>"; };
+		9945C0951730635161FA3967849CFDDA /* PhotoPickerData.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerData.swift; sourceTree = "<group>"; };
+		99B2AF70352CAFCF74F5CEBDD94B44DF /* PhotoSplitViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoSplitViewController.swift; sourceTree = "<group>"; };
+		9B5D8F653A3AC02DF965195F0523BA68 /* Core+UIFont.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+UIFont.swift"; sourceTree = "<group>"; };
+		9B7E31CA1C61D5ABE30EB555D599D897 /* PhotoPickerViewController+AlbumView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPickerViewController+AlbumView.swift"; sourceTree = "<group>"; };
+		9C63642984935E320AA2CC7BEF74C6E7 /* Picker+UIViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Picker+UIViewController.swift"; sourceTree = "<group>"; };
+		9D1877F0332A17D181A9D7E0DBFC4EB6 /* PhotoManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoManager.swift; sourceTree = "<group>"; };
+		9D314E26481D830ED5461E851BE6CF16 /* PhotoPickerControllerProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerControllerProtocol.swift; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9E2C926F15BB0275CDDAA84668D2A58A /* AssetURLResult.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AssetURLResult.swift; path = Sources/HXPhotoPicker/Picker/AssetURLResult.swift; sourceTree = "<group>"; };
+		9E7A62949CACBC05E81C4870AE5EED27 /* DeniedAuthorizationView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DeniedAuthorizationView.swift; sourceTree = "<group>"; };
+		9F5EA205DADB621B18C5DD551C90C52F /* PhotoPickerControllerFectch.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerControllerFectch.swift; sourceTree = "<group>"; };
+		A0DD5DCC63B7C883CD9843704FDC1B6E /* PhotoPickerController+Transitioning.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPickerController+Transitioning.swift"; sourceTree = "<group>"; };
+		A1C2EA5439DB56B9F030B967DF40E41B /* PhotoPreviewContentLivePhotoView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPreviewContentLivePhotoView.swift; sourceTree = "<group>"; };
+		A4150144FB4BCBFDED788B0B5C6C4A0B /* PickerBottomViewConfiguration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PickerBottomViewConfiguration.swift; sourceTree = "<group>"; };
+		A436B59B7B28EBC503600F95965F2167 /* HXPhotoPicker.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = HXPhotoPicker.release.xcconfig; sourceTree = "<group>"; };
+		A77B51404C8BC6471055C523E5268849 /* PhotoPickerViewController+FetchAsset.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPickerViewController+FetchAsset.swift"; sourceTree = "<group>"; };
+		A82827B6C52320B77F552F799EC0065A /* HXPhotoPicker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HXPhotoPicker.swift; path = Sources/HXPhotoPicker/Core/HXPhotoPicker.swift; sourceTree = "<group>"; };
+		A894474F938F12248F1FBD705B6D741A /* Core+LayerRTLFrame.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+LayerRTLFrame.swift"; sourceTree = "<group>"; };
+		A9F94DD0212D83ABE750BA08703ADE22 /* NotAuthorizedConfiguration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NotAuthorizedConfiguration.swift; sourceTree = "<group>"; };
+		AAA646EF6F8E7F9068EFAAC45AF279A4 /* SelectBoxConfiguration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SelectBoxConfiguration.swift; sourceTree = "<group>"; };
+		AAB4E02E5D4DAA48C10DCCAC2E3741C2 /* HXLog.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HXLog.swift; sourceTree = "<group>"; };
+		AC4BE198B105802D5BCCFCF7A4EF60DD /* ImageViewConfig.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ImageViewConfig.swift; sourceTree = "<group>"; };
+		AE20F250FB7CDBE09087BF058E84A863 /* PhotoPickerFilterItemView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerFilterItemView.swift; sourceTree = "<group>"; };
+		AE2215BDC9DFA53A5D00A7978ECF0E69 /* Picker+LivePhotoTools.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Picker+LivePhotoTools.swift"; sourceTree = "<group>"; };
+		AE626C258769896D3F885021684B2445 /* PhotoPickerViewCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerViewCell.swift; sourceTree = "<group>"; };
+		AF0F8612D9B412D884CF0371142DACF6 /* PhotoBaseViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoBaseViewController.swift; sourceTree = "<group>"; };
+		B1715C069AB6D5EEF1C5C225ADE5D85D /* PhotoAsset+Image.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoAsset+Image.swift"; sourceTree = "<group>"; };
+		B2BF5F6C6D794F0B9B3471907320A36F /* Core+Bundle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+Bundle.swift"; sourceTree = "<group>"; };
+		B38BB668D3B9C17CD2230F27C6D4A338 /* Core+Dictionary.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+Dictionary.swift"; sourceTree = "<group>"; };
+		B583A98D0AD49D664037F6303063233B /* AssetSaveUtil.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AssetSaveUtil.swift; sourceTree = "<group>"; };
+		B5CE0046BEE2674C5D3C6D5E8702B61F /* AlbumTitleViewConfiguration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AlbumTitleViewConfiguration.swift; sourceTree = "<group>"; };
+		B6AE0BA3D60FE01E452AED54D84DCAC0 /* PhotoAsset+Request.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoAsset+Request.swift"; sourceTree = "<group>"; };
+		B6DD3BDA7F9131DA29F46A0D81A13196 /* PhotoPickerView+CollectionView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPickerView+CollectionView.swift"; sourceTree = "<group>"; };
+		B8347D6F9D876342563C4E8098213121 /* Pods-HXPhotoPickerExample-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-HXPhotoPickerExample-frameworks.sh"; sourceTree = "<group>"; };
+		BA4AAD1AF772F5EAEBA30AFD8F9DCE54 /* VideoPlaySliderView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = VideoPlaySliderView.swift; sourceTree = "<group>"; };
+		BB9440D4D081FE6CC4CFC5E772C5CAB8 /* AssetResult.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AssetResult.swift; path = Sources/HXPhotoPicker/Picker/AssetResult.swift; sourceTree = "<group>"; };
+		BC7C053143475BA2D44A2DACC39C5A27 /* PhotoHUDProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoHUDProtocol.swift; sourceTree = "<group>"; };
+		BCB270F702A5B7D0A67EB5EADF652193 /* PhotoPreviewSelectedViewCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPreviewSelectedViewCell.swift; sourceTree = "<group>"; };
+		BD623A4951E8B51BA61B4A9AB974E971 /* HXPhotoPicker.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = HXPhotoPicker.debug.xcconfig; sourceTree = "<group>"; };
+		BF2C3BBFA33E6CECF8104FD180172A20 /* PreviewViewConfiguration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PreviewViewConfiguration.swift; sourceTree = "<group>"; };
+		C1D4668DCABB1432E0E657B509C888B5 /* PhotoAssetCollection.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoAssetCollection.swift; sourceTree = "<group>"; };
+		C38E6383B2E7A60124977287F217EF3C /* PhotoFetchAssetCollection.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoFetchAssetCollection.swift; sourceTree = "<group>"; };
+		C4EF17271D7F20176CD6AF40C163E624 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		C65309835B12DE0F75F79920C00A4D90 /* HXCollectionView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HXCollectionView.swift; sourceTree = "<group>"; };
+		C9BCC60D1DB199588D8449F86FC88281 /* PhotoToolBar.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoToolBar.swift; sourceTree = "<group>"; };
+		CA0FA23181E1B0F518C7A51B4343E598 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		CAEAF387D84E12918D7166388CC4E68F /* PhotoManager+Language.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoManager+Language.swift"; sourceTree = "<group>"; };
+		CBCFDBFE257D7769DE4E919E8142AFF1 /* ExportPreset.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExportPreset.swift; sourceTree = "<group>"; };
+		CC846E552DB647AEC29F8A5ADEF71675 /* PhotoBrowser.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoBrowser.swift; sourceTree = "<group>"; };
+		CFD4FD1BFF629445646F8462FA3AE966 /* HXImageViewProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HXImageViewProtocol.swift; sourceTree = "<group>"; };
+		D0542BC440261DD539254310A098F143 /* PhotoAlbumCollectionCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoAlbumCollectionCell.swift; sourceTree = "<group>"; };
+		D1F0448C1A1C4DE81916433109E7F4ED /* PhotoHUDConfig.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoHUDConfig.swift; sourceTree = "<group>"; };
+		D23567CDDA446D2D32714AED76C83C2B /* PhotoPickerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerView.swift; sourceTree = "<group>"; };
+		D2B8929C4D74A4638CC063D463DC7592 /* PhotoMyAlbumViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoMyAlbumViewController.swift; sourceTree = "<group>"; };
+		D51725AC7777E7416CC1A12530C02F32 /* PhotoPreviewVideoView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPreviewVideoView.swift; sourceTree = "<group>"; };
+		D53B14086BEA03EF46BDE1979B1C5A8F /* PhotoPickerPageViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerPageViewController.swift; sourceTree = "<group>"; };
+		D5DC8FFA3008D62F482403AC5733CD51 /* PhotoPickerController+PickerData.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPickerController+PickerData.swift"; sourceTree = "<group>"; };
+		D6453D04DE6B3036A22A5604AE11E881 /* Pods-SwiftUIExample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SwiftUIExample.debug.xcconfig"; sourceTree = "<group>"; };
+		D70EDFABB4AE567887DB50CF0EA5C479 /* TickView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TickView.swift; sourceTree = "<group>"; };
+		D7AD4F99DA9E674F45726F07860FF06E /* Core+UILabel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+UILabel.swift"; sourceTree = "<group>"; };
+		D88417685A8309455EAC636719911CB3 /* Pods-SwiftUIExample.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SwiftUIExample.modulemap"; sourceTree = "<group>"; };
+		DAD26A10057045149A5D17B48925BA7A /* Pods-SwiftUIExample */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-SwiftUIExample"; path = Pods_SwiftUIExample.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		DAE384110B58D023D8722F2469D05F3E /* PhotoPickerListCondition.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerListCondition.swift; sourceTree = "<group>"; };
+		DBBEAEAD71659C798EC30DE3B72BA204 /* AssetManager+Asset.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "AssetManager+Asset.swift"; sourceTree = "<group>"; };
+		DBFE60198B0CC5405E128FA5E7D9D49F /* Core+UIView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+UIView.swift"; sourceTree = "<group>"; };
+		DC07C93DC2DEA2498D7A004910C38ED9 /* Pods-HXPhotoPickerExample-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-HXPhotoPickerExample-Info.plist"; sourceTree = "<group>"; };
+		DC24D8D1EB5F962F74A46013026FC1A9 /* PhotoAlbumViewCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoAlbumViewCell.swift; sourceTree = "<group>"; };
+		DC3E10FD1552333210295697BF747189 /* PickerResult.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PickerResult.swift; path = Sources/HXPhotoPicker/Picker/PickerResult.swift; sourceTree = "<group>"; };
+		DD6976E57714440F91A3C7DA9702B8C9 /* AlbumViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AlbumViewController.swift; sourceTree = "<group>"; };
+		DDAB467C0640BDCB0F4CBC287D300EFE /* Core+UIBarButtonItem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+UIBarButtonItem.swift"; sourceTree = "<group>"; };
+		DF6A9AFAD80585E37B6D645B76CE9192 /* Core+FileManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+FileManager.swift"; sourceTree = "<group>"; };
+		E21AEE130F77AE7FCC12FDD80AFD8AFC /* PhotoListConfiguration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoListConfiguration.swift; sourceTree = "<group>"; };
+		E2BEDCA97A85218C396B0CCD4021833F /* PhotoPickerViewController+Camera.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPickerViewController+Camera.swift"; sourceTree = "<group>"; };
+		E3605132548866ECCF20CE0B08994D32 /* Core+UITableView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+UITableView.swift"; sourceTree = "<group>"; };
+		E419699520675BE0AB907B787B48B0A0 /* PhotoPreviewListViewLayout.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPreviewListViewLayout.swift; sourceTree = "<group>"; };
+		E4C49CB1EA3B09347E2ADAFC04FF6A16 /* SystemCameraViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SystemCameraViewController.swift; sourceTree = "<group>"; };
+		E4C4C22A0FB5ACB79DC6700191E54B09 /* PhotosUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PhotosUI.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/PhotosUI.framework; sourceTree = DEVELOPER_DIR; };
+		E51D8432A6F3E8A25E26DC6AC8C7AA5D /* PhotoToolBarView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoToolBarView.swift; sourceTree = "<group>"; };
+		E635687C3AA5B3B412C423213DF0C25F /* Core+UICollectionView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+UICollectionView.swift"; sourceTree = "<group>"; };
+		E6EF838A9DC410790EE71202FE738DF4 /* Pods-HXPhotoPickerExample-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-HXPhotoPickerExample-acknowledgements.markdown"; sourceTree = "<group>"; };
+		E6F45A38F05E7905FF418D27AD45AE3E /* PhotoDeniedAuthorization.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoDeniedAuthorization.swift; sourceTree = "<group>"; };
+		E7D2B5E953071533BBA18AFAFA080CD3 /* AssetPermissionsUtil.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AssetPermissionsUtil.swift; sourceTree = "<group>"; };
+		E7FACF0656056AFACF2C82D01BD89750 /* Pods-HXPhotoPickerExample */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-HXPhotoPickerExample"; path = Pods_HXPhotoPickerExample.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		E96B1B022736F0209EB0E687D8C13453 /* PhotoNavigationItem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoNavigationItem.swift; sourceTree = "<group>"; };
+		E9B32CA6E39676C6DEC129159C03BA31 /* PhotoPickerControllerInteractiveAnimator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerControllerInteractiveAnimator.swift; sourceTree = "<group>"; };
+		EA1CE862BFAAFC16F1F50C6A085D2643 /* PhotoPickerWeChatViewCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerWeChatViewCell.swift; sourceTree = "<group>"; };
+		EABAA43EE94D1622C30E03E83DA952BD /* Picker+UIImageView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Picker+UIImageView.swift"; sourceTree = "<group>"; };
+		EAC19E29C0E90A5557054B61400EA7A8 /* ProgressHUD.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProgressHUD.swift; sourceTree = "<group>"; };
+		EB871810982B6D54B8DB84E56F278052 /* PhotoPickerView+Cell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPickerView+Cell.swift"; sourceTree = "<group>"; };
+		EC0403855FAD24EAB223B9030C45AB36 /* SystemCameraConfiguration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SystemCameraConfiguration.swift; sourceTree = "<group>"; };
+		ED9E29B18072A5FEDCEAF411B7368D70 /* AlbumTitleView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AlbumTitleView.swift; sourceTree = "<group>"; };
+		EDC687CBDAA3D145D1BDAF110792E6E1 /* PhotoToolBarGlassView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoToolBarGlassView.swift; sourceTree = "<group>"; };
+		EE4CB1EEB82E008DB6E6B92CDEF6C063 /* PickerTypes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PickerTypes.swift; sourceTree = "<group>"; };
+		EED1F39E69C4CC9A5944CC3F8F8A449C /* PhotoToolBarEmptyView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoToolBarEmptyView.swift; sourceTree = "<group>"; };
+		EF35E2237225CEDEAA1AF040EFB93004 /* PhotoControllerEvent.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoControllerEvent.swift; sourceTree = "<group>"; };
+		EF655A0323343DC9425583BA4B7F95D2 /* HXPhotoPicker-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "HXPhotoPicker-dummy.m"; sourceTree = "<group>"; };
+		F1EBC618A0FB79F2A375C7287000B4E8 /* PhotoPreviewListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPreviewListView.swift; sourceTree = "<group>"; };
+		F35C62DBD4531C2DE234CEE809746FF2 /* PreviewVideoControlViewCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PreviewVideoControlViewCell.swift; sourceTree = "<group>"; };
+		F5129A2E1D048448ADE90ADD1A449796 /* Core+URL.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Core+URL.swift"; sourceTree = "<group>"; };
+		F57728249CD17A43757DDF910ED9A1CB /* PhotoPreviewViewController+Toolbar.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhotoPreviewViewController+Toolbar.swift"; sourceTree = "<group>"; };
+		F69BD291EBC7AE19E85A58C93B3D7C6C /* PhotoPreviewViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPreviewViewController.swift; sourceTree = "<group>"; };
+		F72BABC52B17E23E1A4C93D5AE1A349D /* PhotoPanGestureRecognizer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPanGestureRecognizer.swift; sourceTree = "<group>"; };
+		F91DC5BCBFBB8452F187D5173B8B9ED7 /* AssetManager+PlayerItem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "AssetManager+PlayerItem.swift"; sourceTree = "<group>"; };
+		FB3D992252DA0776F9AB1C2064FC469F /* ArrowViewConfiguration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ArrowViewConfiguration.swift; sourceTree = "<group>"; };
+		FBAE4693082DEA158E5FD87570E20A0E /* SliderView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SliderView.swift; sourceTree = "<group>"; };
+		FBEABECCEE14779A04AC2A8435F526A8 /* PhotoAlbumViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoAlbumViewController.swift; sourceTree = "<group>"; };
+		FD4A3D856313E08AB4796D157DE60907 /* PhotoPickerControllerAnimationTransitioning.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoPickerControllerAnimationTransitioning.swift; sourceTree = "<group>"; };
+		FD8A1A576C8A910AC8EA7B893140280A /* PhotoTextCancelItemView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoTextCancelItemView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4DD0112507F6C870BE1784AB72226850 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2863EE13B5A11C0E2238FC3F89E00AF7 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5889112967D322B8AE0E1104D429FCDD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B9EE6FED1EF9DA9D8CDABB39BEC5B114 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		650254BCA5C8C1F2A4BA06F705C34DCA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				40F333B817196BFE676CFBDEA7AEC975 /* Foundation.framework in Frameworks */,
+				BCC3AEB7CC0790A28D0C276D247CCB3A /* Photos.framework in Frameworks */,
+				2C94328384DC4C713DF28E2E762D7C14 /* PhotosUI.framework in Frameworks */,
+				B619771DE7E39F51A19E6B2B67693605 /* UIKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC298CA6EF635DBFC8407C5E73AC99BB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0468AEFC36F9A8AC6C6C097EA05E4B69 /* Util */ = {
+			isa = PBXGroup;
+			children = (
+				7DBB86181844ED1DB9E7D4272E52750A /* AssetManager.swift */,
+				DBBEAEAD71659C798EC30DE3B72BA204 /* AssetManager+Asset.swift */,
+				82AAEDE789C1656AE9F4AE4EE8FF2083 /* AssetManager+AVAsset.swift */,
+				3CDA2A443FB82968D47230F980ADB304 /* AssetManager+AVAssetExportSession.swift */,
+				6792F2577E5040F131D49093857B3A27 /* AssetManager+Image.swift */,
+				2C0696FF519FC0F2A6A1BF002808187E /* AssetManager+ImageData.swift */,
+				989CE71C7539E99FD0B4F139372C435C /* AssetManager+ImageURL.swift */,
+				6D9779E161C58A7F04518DBD1FF5DA87 /* AssetManager+LivePhoto.swift */,
+				98FA8D41A55B87632ECE49F77FE0E874 /* AssetManager+LivePhotoURL.swift */,
+				F91DC5BCBFBB8452F187D5173B8B9ED7 /* AssetManager+PlayerItem.swift */,
+				6C2262A676590DF0AE9F6AD1654D905E /* AssetManager+VideoURL.swift */,
+				AE2215BDC9DFA53A5D00A7978ECF0E69 /* Picker+LivePhotoTools.swift */,
+				42B54A81371D92C9DD9C1345F149FCD4 /* Picker+PhotoManager.swift */,
+				147B9A3716F5B738C546CD7DD3F333D2 /* Picker+PhotoTools.swift */,
+			);
+			name = Util;
+			path = Sources/HXPhotoPicker/Picker/Util;
+			sourceTree = "<group>";
+		};
+		05C9A44556C3FBC416C75B915381C822 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				40BAE5F99A1F56F5D387DE56748A7607 /* HXPhotoPicker.bundle */,
+				23A8A68CB73CB06A2C259BB42E82A95F /* PrivacyInfo.xcprivacy */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		0AA2E3D35293E1E1D6E9EF54624EE09F /* Preview */ = {
+			isa = PBXGroup;
+			children = (
+				13BE5588CA2D09A80330D0627B306675 /* PhotoPeekViewController.swift */,
+				F69BD291EBC7AE19E85A58C93B3D7C6C /* PhotoPreviewViewController.swift */,
+				447C311F8F957CF3EAE1AD31CBD8650F /* PhotoPreviewViewController+CollectionView.swift */,
+				86EE09BEC93E5A801E0AB7198F84DA45 /* PhotoPreviewViewController+Editor.swift */,
+				22D7C57922BDBE15592FB51156B26E8A /* PhotoPreviewViewController+NavigationController.swift */,
+				2678AF6E24289F1C4B5548DC0EB88FC9 /* PhotoPreviewViewController+SelectBox.swift */,
+				F57728249CD17A43757DDF910ED9A1CB /* PhotoPreviewViewController+Toolbar.swift */,
+				3F991DB34E394B2537E8FDC4E61F992D /* PhotoPreviewViewControllerProtocol.swift */,
+			);
+			name = Preview;
+			path = Preview;
+			sourceTree = "<group>";
+		};
+		0D01723C36EE2A1383AD6930167A27EB /* AlbumList */ = {
+			isa = PBXGroup;
+			children = (
+				61D5D6148ACCCC63D84E8A462E31CBF3 /* PhotoAlbumController.swift */,
+				37343D720C5EA4BB581D561163EE6128 /* PhotoAlbumList.swift */,
+			);
+			name = AlbumList;
+			path = AlbumList;
+			sourceTree = "<group>";
+		};
+		0D909C8E2A09B40F62336DD6789A7E2B /* Util */ = {
+			isa = PBXGroup;
+			children = (
+				E7D2B5E953071533BBA18AFAFA080CD3 /* AssetPermissionsUtil.swift */,
+				B583A98D0AD49D664037F6303063233B /* AssetSaveUtil.swift */,
+				1417973CD1462D5751BF4BEA82B39D5E /* ImageResource.swift */,
+				9D1877F0332A17D181A9D7E0DBFC4EB6 /* PhotoManager.swift */,
+				901E7DF89E3F343750DEC0D4AE196889 /* PhotoManager+Download.swift */,
+				CAEAF387D84E12918D7166388CC4E68F /* PhotoManager+Language.swift */,
+				70CE2E2780035A9CCE8C3D3CEB104E83 /* PhotoTools.swift */,
+				81F8EF6903B3F73A7B869A3385725716 /* PhotoTools+Alert.swift */,
+				80950974FE382CBB56EC408D1E96A278 /* PhotoTools+Camera.swift */,
+				364B2DBB99CDFB90CDD69044BEF5F895 /* PhotoTools+File.swift */,
+				03A06F926EDA90E748A54470A904CF61 /* TextManager.swift */,
+			);
+			name = Util;
+			path = Sources/HXPhotoPicker/Core/Util;
+			sourceTree = "<group>";
+		};
+		0DC0F168417E4BE647504F6C438DA31D /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				496ECF3179501E0C9879DCAEB43F3272 /* HXPhotoPicker */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		0E3D3E5E36EC3045EC01F63EF2EA5C36 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				3A7F8AFA9CBE2D99E78F688C303B1F18 /* CaptureVideoPreviewView.swift */,
+				9E7A62949CACBC05E81C4870AE5EED27 /* DeniedAuthorizationView.swift */,
+				886E5C72B5870B327E370CA0ABF8C951 /* PhotoImageCancelItemView.swift */,
+				827F121A4A7E96E1473A13324F99024D /* PhotoPickerBottomNumberView.swift */,
+				AE20F250FB7CDBE09087BF058E84A863 /* PhotoPickerFilterItemView.swift */,
+				221136DB706CCAF7382DD56727BE5FAE /* PhotoPickerFinishItemView.swift */,
+				A1C2EA5439DB56B9F030B967DF40E41B /* PhotoPreviewContentLivePhotoView.swift */,
+				7DF6A682FCC408CB90A0F0F9725F6B35 /* PhotoPreviewContentPhotoView.swift */,
+				96322E46B2E9C189AC57BDB2B3AEF56B /* PhotoPreviewContentVideoView.swift */,
+				0C13FDFE4956443E3B4D0E06ADC38EF5 /* PhotoPreviewContentViewProtocol.swift */,
+				D51725AC7777E7416CC1A12530C02F32 /* PhotoPreviewVideoView.swift */,
+				FD8A1A576C8A910AC8EA7B893140280A /* PhotoTextCancelItemView.swift */,
+				5FCE747BF2763B9E8D7F10DC2FB18284 /* PhotoThumbnailView.swift */,
+				6735FD5895F92601B2E9166177E07EED /* Album */,
+				B4EE1FCBBD1CC351D26E1FCD26A93DB6 /* Cell */,
+				7552460EC2550B7B5F44544D2A9D802F /* Kit */,
+				9C14167193E7E6F6D2C3266AFB53F229 /* ToolBar */,
+			);
+			name = View;
+			path = Sources/HXPhotoPicker/Picker/View;
+			sourceTree = "<group>";
+		};
+		120AD946F768AD52DB1F8837A540806C /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				8C13AF082A6634A56093095DFA4C01B1 /* AppearanceStyle.swift */,
+				0DE8866189A3C1CF34F70A72FCEA1BAC /* CustomLanguage.swift */,
+				CBCFDBFE257D7769DE4E919E8142AFF1 /* ExportPreset.swift */,
+				AAB4E02E5D4DAA48C10DCCAC2E3741C2 /* HXLog.swift */,
+				1F44B1318D0AF314EEA6E387D3A302EC /* ImageContentType.swift */,
+				0B36ACFC95AE03AFAEE8C63C36955FE4 /* IndicatorType.swift */,
+				8892E344C38A2504B3C254FB5FE94C03 /* LanguageType.swift */,
+				F72BABC52B17E23E1A4C93D5AE1A349D /* PhotoPanGestureRecognizer.swift */,
+			);
+			name = Model;
+			path = Sources/HXPhotoPicker/Core/Model;
+			sourceTree = "<group>";
+		};
+		2E598698E7593FBB6E26EA61B209B75A /* Transition */ = {
+			isa = PBXGroup;
+			children = (
+				08FE4D32454B49E33A99A0B75DE1CE7B /* PhotoBrowserAnimator.swift */,
+				2D5B730266A12B1A0FB77179873257E6 /* PhotoBrowserInteractiveAnimator.swift */,
+				22910B486A52F74B5F09BE2304F7C355 /* PhotoPickerControllerAnimator.swift */,
+				E9B32CA6E39676C6DEC129159C03BA31 /* PhotoPickerControllerInteractiveAnimator.swift */,
+				86E538BB820B2C107EC3CA463B7D2E80 /* PickerInteractiveTransition.swift */,
+				02E7147C3417C0D7DD683BB1D04E293B /* PickerTransition.swift */,
+			);
+			name = Transition;
+			path = Sources/HXPhotoPicker/Picker/Transition;
+			sourceTree = "<group>";
+		};
+		2FD6CAF05C32BF149AE3164442720849 /* Picker */ = {
+			isa = PBXGroup;
+			children = (
+				BB9440D4D081FE6CC4CFC5E772C5CAB8 /* AssetResult.swift */,
+				9E2C926F15BB0275CDDAA84668D2A58A /* AssetURLResult.swift */,
+				DC3E10FD1552333210295697BF747189 /* PickerResult.swift */,
+				4F8209BD68A5FA7EEC926D16346F7979 /* Config */,
+				A027299CAB23C1F1823C2F2C09E1641C /* Controller */,
+				DFEB86B1FC31309F2A3762FB53DE95D0 /* Data */,
+				F2AFAF143B26DE23A7CFA05FC93CB824 /* Extension */,
+				89E00329DBBE854F82FE72643F43F5B6 /* Model */,
+				722045E8DEED02D429DF87DB42C18A91 /* PickerView */,
+				9B27A101C105F9FEF8D1F3395431A8DD /* Protocol */,
+				2E598698E7593FBB6E26EA61B209B75A /* Transition */,
+				0468AEFC36F9A8AC6C6C097EA05E4B69 /* Util */,
+				0E3D3E5E36EC3045EC01F63EF2EA5C36 /* View */,
+			);
+			name = Picker;
+			sourceTree = "<group>";
+		};
+		3E7B26B9033008236FC1178549F89D5A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				24DDD4A0849B06C0942057220E1E81B2 /* HXPhotoPicker */,
+				07FCAF745F3EEC27684AB03948F3A3EE /* HXPhotoPicker-HXPhotoPicker_Privacy */,
+				E7FACF0656056AFACF2C82D01BD89750 /* Pods-HXPhotoPickerExample */,
+				DAD26A10057045149A5D17B48925BA7A /* Pods-SwiftUIExample */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		406863278F9FDC83EEA9CC018D89EEAA /* Browser */ = {
+			isa = PBXGroup;
+			children = (
+				CC846E552DB647AEC29F8A5ADEF71675 /* PhotoBrowser.swift */,
+			);
+			name = Browser;
+			path = Browser;
+			sourceTree = "<group>";
+		};
+		496ECF3179501E0C9879DCAEB43F3272 /* HXPhotoPicker */ = {
+			isa = PBXGroup;
+			children = (
+				BDEB4C3A010CBE10277C6DBB1C9DA53D /* Core */,
+				2FD6CAF05C32BF149AE3164442720849 /* Picker */,
+				ABE21563A951CFBF25950C92CBC87D89 /* Pod */,
+				05C9A44556C3FBC416C75B915381C822 /* Resources */,
+				A3B624BC65E2523D79FC26EDBB7AB269 /* Support Files */,
+			);
+			name = HXPhotoPicker;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		4D27B2E27F87E72D584F53E192B07381 /* PhotoList */ = {
+			isa = PBXGroup;
+			children = (
+				6A968D30ACDE7C5E8DBDBC11BBEC31B4 /* PhotoPickerList.swift */,
+				6D6817AAAF08E7D746FED4EB00546D59 /* PhotoPickerListAssets.swift */,
+				33471D4DBD43FDA63691A9154568F1A7 /* PhotoPickerListCollectionView.swift */,
+				DAE384110B58D023D8722F2469D05F3E /* PhotoPickerListCondition.swift */,
+				8370EBC9964691FECB773579F0912474 /* PhotoPickerListConfig.swift */,
+				8D2398CA6AE56EC1B2CDE64A7C03A873 /* PhotoPickerListFectchCell.swift */,
+				3234904A05D249A23AEB18C4D84022CE /* PhotoPickerListSwipeSelect.swift */,
+				215292B619372841A77099B773746D6C /* PhotoPickerNavigationTitle.swift */,
+			);
+			name = PhotoList;
+			path = PhotoList;
+			sourceTree = "<group>";
+		};
+		4F8209BD68A5FA7EEC926D16346F7979 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				5BC52E0386313479EFA0C0F37C489D5F /* AlbumListConfiguration.swift */,
+				B5CE0046BEE2674C5D3C6D5E8702B61F /* AlbumTitleViewConfiguration.swift */,
+				FB3D992252DA0776F9AB1C2064FC469F /* ArrowViewConfiguration.swift */,
+				9929DFA1EC1502BBA38725F28CA36661 /* EmptyViewConfiguration.swift */,
+				A9F94DD0212D83ABE750BA08703ADE22 /* NotAuthorizedConfiguration.swift */,
+				8F266E20F33F8D0EFE6FBAD833ACC9D7 /* PhotoAlbumControllerConfiguration.swift */,
+				837B8E5560EE1B109D6362E92D802B08 /* PhotoListCellConfiguration.swift */,
+				E21AEE130F77AE7FCC12FDD80AFD8AFC /* PhotoListConfiguration.swift */,
+				A4150144FB4BCBFDED788B0B5C6C4A0B /* PickerBottomViewConfiguration.swift */,
+				1C22516CFA03B3CC3B94EC12262814AA /* PickerConfiguration.swift */,
+				BF2C3BBFA33E6CECF8104FD180172A20 /* PreviewViewConfiguration.swift */,
+				EC0403855FAD24EAB223B9030C45AB36 /* SystemCameraConfiguration.swift */,
+			);
+			name = Config;
+			path = Sources/HXPhotoPicker/Picker/Config;
+			sourceTree = "<group>";
+		};
+		59A3BAE21A2DD9768BFC4AEAE13FC0E4 /* Fetch */ = {
+			isa = PBXGroup;
+			children = (
+				958168EE727366C0CCFF5E22D689FCB6 /* PhotoFetchAsset.swift */,
+				C38E6383B2E7A60124977287F217EF3C /* PhotoFetchAssetCollection.swift */,
+			);
+			name = Fetch;
+			path = Fetch;
+			sourceTree = "<group>";
+		};
+		6735FD5895F92601B2E9166177E07EED /* Album */ = {
+			isa = PBXGroup;
+			children = (
+				7A2C7CF7A4A0E028359E89214250265A /* AlbumGlassTitleView.swift */,
+				2ACAE37069D4BB41E6E12B4EBD27041A /* AlbumListView.swift */,
+				159A5B027900337CBA461264A3475550 /* AlbumSectionHeaderView.swift */,
+				ED9E29B18072A5FEDCEAF411B7368D70 /* AlbumTitleView.swift */,
+				7C1FAD5B342A04B9CF4C12AF853541A7 /* PhotoAlbumHeaderView.swift */,
+			);
+			name = Album;
+			path = Album;
+			sourceTree = "<group>";
+		};
+		68921008B353EAEA8C3667A08D5380AC /* Album */ = {
+			isa = PBXGroup;
+			children = (
+				79C5B9CC895C2A9BA7F4E669A951E4A6 /* AlbumViewBaseCell.swift */,
+				7A1ADBC49FBB2D34991D82F94D3AC273 /* AlbumViewCell.swift */,
+				D0542BC440261DD539254310A098F143 /* PhotoAlbumCollectionCell.swift */,
+				514FFE79902542019DF5294C4D14C27D /* PhotoAlbumCollectionViewCell.swift */,
+				DC24D8D1EB5F962F74A46013026FC1A9 /* PhotoAlbumViewCell.swift */,
+			);
+			name = Album;
+			path = Album;
+			sourceTree = "<group>";
+		};
+		722045E8DEED02D429DF87DB42C18A91 /* PickerView */ = {
+			isa = PBXGroup;
+			children = (
+				7AAE163DF92F947EAF4F9974124FACA3 /* PhotoPickerSwitchLayout.swift */,
+				D23567CDDA446D2D32714AED76C83C2B /* PhotoPickerView.swift */,
+				04231EAE2616F52F5F67DA4AE562DF66 /* PhotoPickerView+Asset.swift */,
+				73638AC6B30747A8D84F6C913B933835 /* PhotoPickerView+Camera.swift */,
+				EB871810982B6D54B8DB84E56F278052 /* PhotoPickerView+Cell.swift */,
+				B6DD3BDA7F9131DA29F46A0D81A13196 /* PhotoPickerView+CollectionView.swift */,
+				2D91A957ACA71B3A70B444C1898CE0AA /* PhotoPickerView+Editor.swift */,
+				6B153E1E5A2DFF7D584B1FCCF2D0356C /* PhotoPickerView+Function.swift */,
+				1BBE6CA1BE45A81720E2B6A64C7ED7A8 /* PhotoPickerView+Preview.swift */,
+				07749E82DC6B637054259E06E1B5AB9E /* PhotoPickerViewProtocol.swift */,
+			);
+			name = PickerView;
+			path = Sources/HXPhotoPicker/Picker/PickerView;
+			sourceTree = "<group>";
+		};
+		7552460EC2550B7B5F44544D2A9D802F /* Kit */ = {
+			isa = PBXGroup;
+			children = (
+				5EFCDC1C219D03F133C3CAB0C8AF6B34 /* ArrowView.swift */,
+				46B031358463A9FFE77A68D7EB4F33A3 /* EmptyView.swift */,
+				D70EDFABB4AE567887DB50CF0EA5C479 /* TickView.swift */,
+			);
+			name = Kit;
+			path = Kit;
+			sourceTree = "<group>";
+		};
+		75DF71B938734B157E3A10BBEA47E79E /* Pods-HXPhotoPickerExample */ = {
+			isa = PBXGroup;
+			children = (
+				0A534EFF9F20C002918C9571F79DEC9F /* Pods-HXPhotoPickerExample.modulemap */,
+				E6EF838A9DC410790EE71202FE738DF4 /* Pods-HXPhotoPickerExample-acknowledgements.markdown */,
+				232837951C5BC6EBE2733F9CA689877B /* Pods-HXPhotoPickerExample-acknowledgements.plist */,
+				70B90DB691AA8A0F8054A369EAC03E0A /* Pods-HXPhotoPickerExample-dummy.m */,
+				B8347D6F9D876342563C4E8098213121 /* Pods-HXPhotoPickerExample-frameworks.sh */,
+				DC07C93DC2DEA2498D7A004910C38ED9 /* Pods-HXPhotoPickerExample-Info.plist */,
+				32E002366122BD19E6636D7A82F29F73 /* Pods-HXPhotoPickerExample-umbrella.h */,
+				8DF51D230A702BC7854ACDD7740547DF /* Pods-HXPhotoPickerExample.debug.xcconfig */,
+				77695630F59D4DF584FD5FEDC67D5B77 /* Pods-HXPhotoPickerExample.release.xcconfig */,
+			);
+			name = "Pods-HXPhotoPickerExample";
+			path = "Target Support Files/Pods-HXPhotoPickerExample";
+			sourceTree = "<group>";
+		};
+		89E00329DBBE854F82FE72643F43F5B6 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				839D190E5893A5C0B1DACD5BB6D84B0B /* AssetError.swift */,
+				2BCA800615636DE695B7D6C9ACFFFD11 /* LivePhotoError.swift */,
+				C1D4668DCABB1432E0E657B509C888B5 /* PhotoAssetCollection.swift */,
+				6EDEA9C1FB96753D88971C5AF9859A9D /* PhotoError.swift */,
+				7DE6647F5552A1338B8FFFE5912A4DF8 /* PickerManager.swift */,
+				EE4CB1EEB82E008DB6E6B92CDEF6C063 /* PickerTypes.swift */,
+				E73B05A257418333B19206C4EF978688 /* LocalAsset */,
+				A22F425892D00E9599B5C082507ACBD3 /* PhotoAsset */,
+			);
+			name = Model;
+			path = Sources/HXPhotoPicker/Picker/Model;
+			sourceTree = "<group>";
+		};
+		944E9F05D883026F23119A657A070688 /* Pods-SwiftUIExample */ = {
+			isa = PBXGroup;
+			children = (
+				D88417685A8309455EAC636719911CB3 /* Pods-SwiftUIExample.modulemap */,
+				56924C5C8362216DD4BA2C5A5306FDC9 /* Pods-SwiftUIExample-acknowledgements.markdown */,
+				53DE6FC5633D8B741FF1F3C373099269 /* Pods-SwiftUIExample-acknowledgements.plist */,
+				020F6583480E4355E569E0909AD46925 /* Pods-SwiftUIExample-dummy.m */,
+				2EF5577155B58CA9BA6A56D630D158F4 /* Pods-SwiftUIExample-Info.plist */,
+				86C3E1096460DB49E4172FE727E03F93 /* Pods-SwiftUIExample-umbrella.h */,
+				D6453D04DE6B3036A22A5604AE11E881 /* Pods-SwiftUIExample.debug.xcconfig */,
+				85FF8149199E22273D3FCCE66BF6B7C8 /* Pods-SwiftUIExample.release.xcconfig */,
+			);
+			name = "Pods-SwiftUIExample";
+			path = "Target Support Files/Pods-SwiftUIExample";
+			sourceTree = "<group>";
+		};
+		9A1F42BBC84215E9FA13AE850EFA3C73 /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+				80D4B6EFBBC366F7FB7979F59449DD0B /* Core+AVAsset.swift */,
+				B2BF5F6C6D794F0B9B3471907320A36F /* Core+Bundle.swift */,
+				6958D8B6DCEE08DA090DEDB00F5FBEA2 /* Core+CALayer.swift */,
+				093BBDBAC64F0243071C9E134C6B0051 /* Core+CGFloat.swift */,
+				22372F634520E2A8191A27967DFD52E4 /* Core+Data.swift */,
+				B38BB668D3B9C17CD2230F27C6D4A338 /* Core+Dictionary.swift */,
+				DF6A9AFAD80585E37B6D645B76CE9192 /* Core+FileManager.swift */,
+				A894474F938F12248F1FBD705B6D741A /* Core+LayerRTLFrame.swift */,
+				27E7850B67BAE0D08B22F77F344D8D2B /* Core+NSObject.swift */,
+				4A5AFEF1B5F8AD489A78CAEFA264EC2B /* Core+String.swift */,
+				263A9B043BF0C1E07313F38799CF5F84 /* Core+UIApplication.swift */,
+				DDAB467C0640BDCB0F4CBC287D300EFE /* Core+UIBarButtonItem.swift */,
+				E635687C3AA5B3B412C423213DF0C25F /* Core+UICollectionView.swift */,
+				1EDCDCBEBE90B1CE7F972992396F2034 /* Core+UIColor.swift */,
+				27CFFEDDB103B7459C2ABA7CE8983631 /* Core+UIDevice.swift */,
+				9B5D8F653A3AC02DF965195F0523BA68 /* Core+UIFont.swift */,
+				38D1A42BC3A247009D066FAF7965C82A /* Core+UIImage.swift */,
+				3B1D16647CF1BE529AB127F3C86F9151 /* Core+UIImageView.swift */,
+				D7AD4F99DA9E674F45726F07860FF06E /* Core+UILabel.swift */,
+				E3605132548866ECCF20CE0B08994D32 /* Core+UITableView.swift */,
+				DBFE60198B0CC5405E128FA5E7D9D49F /* Core+UIView.swift */,
+				080958A1E66A91A7489672C698D2583A /* Core+UIViewController.swift */,
+				7F6D25C01F24236C6B7596EB80CBC214 /* Core+UIViewRTLFrame.swift */,
+				F5129A2E1D048448ADE90ADD1A449796 /* Core+URL.swift */,
+			);
+			name = Extension;
+			path = Sources/HXPhotoPicker/Core/Extension;
+			sourceTree = "<group>";
+		};
+		9B27A101C105F9FEF8D1F3395431A8DD /* Protocol */ = {
+			isa = PBXGroup;
+			children = (
+				59A3BAE21A2DD9768BFC4AEAE13FC0E4 /* Fetch */,
+				B3D978B0B42F743AA9E31B8C33A66ACA /* Transition */,
+				A20AA5FF4F42759B85A6D56F538723DD /* UI */,
+			);
+			name = Protocol;
+			path = Sources/HXPhotoPicker/Picker/Protocol;
+			sourceTree = "<group>";
+		};
+		9C14167193E7E6F6D2C3266AFB53F229 /* ToolBar */ = {
+			isa = PBXGroup;
+			children = (
+				6003F885778631528C523B2697166DF0 /* PhotoPermissionPromptView.swift */,
+				F1EBC618A0FB79F2A375C7287000B4E8 /* PhotoPreviewListView.swift */,
+				73D1EA87A62839938C929F7C076E2642 /* PhotoPreviewListViewCell.swift */,
+				E419699520675BE0AB907B787B48B0A0 /* PhotoPreviewListViewLayout.swift */,
+				2E0F67805B4AC74573F575F24DEFD2A0 /* PhotoPreviewSelectedView.swift */,
+				BCB270F702A5B7D0A67EB5EADF652193 /* PhotoPreviewSelectedViewCell.swift */,
+				EED1F39E69C4CC9A5944CC3F8F8A449C /* PhotoToolBarEmptyView.swift */,
+				EDC687CBDAA3D145D1BDAF110792E6E1 /* PhotoToolBarGlassView.swift */,
+				E51D8432A6F3E8A25E26DC6AC8C7AA5D /* PhotoToolBarView.swift */,
+			);
+			name = ToolBar;
+			path = ToolBar;
+			sourceTree = "<group>";
+		};
+		9D3F8D2890AC178127FFAA2A2597E1DC /* Album */ = {
+			isa = PBXGroup;
+			children = (
+				DD6976E57714440F91A3C7DA9702B8C9 /* AlbumViewController.swift */,
+				FBEABECCEE14779A04AC2A8435F526A8 /* PhotoAlbumViewController.swift */,
+				D2B8929C4D74A4638CC063D463DC7592 /* PhotoMyAlbumViewController.swift */,
+			);
+			name = Album;
+			path = Album;
+			sourceTree = "<group>";
+		};
+		A027299CAB23C1F1823C2F2C09E1641C /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				9D3F8D2890AC178127FFAA2A2597E1DC /* Album */,
+				406863278F9FDC83EEA9CC018D89EEAA /* Browser */,
+				EA03A8621BA29B79784EAF455D2D9996 /* Photo */,
+				B130F0A1739A86EEF281576128149F80 /* Picker */,
+				0AA2E3D35293E1E1D6E9EF54624EE09F /* Preview */,
+			);
+			name = Controller;
+			path = Sources/HXPhotoPicker/Picker/Controller;
+			sourceTree = "<group>";
+		};
+		A20AA5FF4F42759B85A6D56F538723DD /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				EF35E2237225CEDEAA1AF040EFB93004 /* PhotoControllerEvent.swift */,
+				E6F45A38F05E7905FF418D27AD45AE3E /* PhotoDeniedAuthorization.swift */,
+				E96B1B022736F0209EB0E687D8C13453 /* PhotoNavigationItem.swift */,
+				9F5EA205DADB621B18C5DD551C90C52F /* PhotoPickerControllerFectch.swift */,
+				56A33FC9B98E71AA5FDAB76035EA373C /* PhotoPickerDataStatus.swift */,
+				0D01723C36EE2A1383AD6930167A27EB /* AlbumList */,
+				4D27B2E27F87E72D584F53E192B07381 /* PhotoList */,
+				F34981499FCF8FE718986295B0295382 /* ToolBar */,
+			);
+			name = UI;
+			path = UI;
+			sourceTree = "<group>";
+		};
+		A22F425892D00E9599B5C082507ACBD3 /* PhotoAsset */ = {
+			isa = PBXGroup;
+			children = (
+				78CBDDF4F4AAEA9CBC425CDCD13E9122 /* PhotoAsset.swift */,
+				2F5F82E6BA632061D8C84491D1CD9788 /* PhotoAsset+Codable.swift */,
+				0189F81685645E2C40F12DE413B48DC8 /* PhotoAsset+Editor.swift */,
+				1180FA1B725CA7AC181C1D04120DC406 /* PhotoAsset+Equatable.swift */,
+				42719DD9BD1EEA2CD9B069D4A0104FEE /* PhotoAsset+FileSize.swift */,
+				B1715C069AB6D5EEF1C5C225ADE5D85D /* PhotoAsset+Image.swift */,
+				389B4A595E0CA606A3B9F2F4176CE5AD /* PhotoAsset+Local.swift */,
+				048B6E86C78CC20DF44F24829B750153 /* PhotoAsset+Network.swift */,
+				B6AE0BA3D60FE01E452AED54D84DCAC0 /* PhotoAsset+Request.swift */,
+				2FBC8C0D4F92DA5F5142A08D8D13405D /* PhotoAsset+URL.swift */,
+				52C0A352EB2E50A7199DDC67B1A016CB /* PhotoAsset+Video.swift */,
+			);
+			name = PhotoAsset;
+			path = PhotoAsset;
+			sourceTree = "<group>";
+		};
+		A3B624BC65E2523D79FC26EDBB7AB269 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				5F6C962CBB68BA1EF96C2331EC0B3343 /* HXPhotoPicker.modulemap */,
+				EF655A0323343DC9425583BA4B7F95D2 /* HXPhotoPicker-dummy.m */,
+				26BB14ED40EDB147BFED0178DE2E163D /* HXPhotoPicker-Info.plist */,
+				74DA2D7E51357080479C6B9E580A85B9 /* HXPhotoPicker-prefix.pch */,
+				61BAE04E1C6CFBC91EBDEF6DE27BED08 /* HXPhotoPicker-umbrella.h */,
+				BD623A4951E8B51BA61B4A9AB974E971 /* HXPhotoPicker.debug.xcconfig */,
+				A436B59B7B28EBC503600F95965F2167 /* HXPhotoPicker.release.xcconfig */,
+				82C3FCE62F869030FADA518838FB8BED /* ResourceBundle-HXPhotoPicker_Privacy-HXPhotoPicker-Info.plist */,
+			);
+			name = "Support Files";
+			path = "Pods/Target Support Files/HXPhotoPicker";
+			sourceTree = "<group>";
+		};
+		ABE21563A951CFBF25950C92CBC87D89 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				3BE01F529DC3BC396D57A9519D778763 /* HXPhotoPicker.podspec */,
+				C4EF17271D7F20176CD6AF40C163E624 /* LICENSE */,
+				792C7BA7B5B00802D37853B595620817 /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		B130F0A1739A86EEF281576128149F80 /* Picker */ = {
+			isa = PBXGroup;
+			children = (
+				595497FE6470927FBE39F9F5104D2E53 /* PhotoPickerFilterViewController.swift */,
+				202B18E152FD6A94DC63ED889B5135A5 /* PhotoPickerListViewController.swift */,
+				D53B14086BEA03EF46BDE1979B1C5A8F /* PhotoPickerPageViewController.swift */,
+				638BF78720A4931A827B930D51A7F487 /* PhotoPickerViewController.swift */,
+				9B7E31CA1C61D5ABE30EB555D599D897 /* PhotoPickerViewController+AlbumView.swift */,
+				E2BEDCA97A85218C396B0CCD4021833F /* PhotoPickerViewController+Camera.swift */,
+				2F7B01D7C0067713D591783709D2F432 /* PhotoPickerViewController+Editor.swift */,
+				A77B51404C8BC6471055C523E5268849 /* PhotoPickerViewController+FetchAsset.swift */,
+				2FF250DA9FF9C7FF1313C19F79ABA414 /* PhotoPickerViewController+PhotoList.swift */,
+				26410C753A0857EE4F2B3BB3FCCE5E1C /* PhotoPickerViewController+Preview.swift */,
+				1BF390B534FEF51F95AA1AF976D9B57D /* PhotoPickerViewController+Toolbar.swift */,
+				E4C49CB1EA3B09347E2ADAFC04FF6A16 /* SystemCameraViewController.swift */,
+			);
+			name = Picker;
+			path = Picker;
+			sourceTree = "<group>";
+		};
+		B3D978B0B42F743AA9E31B8C33A66ACA /* Transition */ = {
+			isa = PBXGroup;
+			children = (
+				8A8806BC3A70194926927691B2355D04 /* PhotoBrowserAnimationTransitioning.swift */,
+				216F1B47901C81BE921270F23E812989 /* PhotoBrowserInteractiveTransition.swift */,
+				FD4A3D856313E08AB4796D157DE60907 /* PhotoPickerControllerAnimationTransitioning.swift */,
+				3B2CD5B17372F5EFF37DF1550CE60D38 /* PhotoPickerControllerInteractiveTransition.swift */,
+			);
+			name = Transition;
+			path = Transition;
+			sourceTree = "<group>";
+		};
+		B4EE1FCBBD1CC351D26E1FCD26A93DB6 /* Cell */ = {
+			isa = PBXGroup;
+			children = (
+				49846F37FD050E1237A50A9361DF6BCB /* PhotoLoadingView.swift */,
+				03413F966C0459DCCC593AEAB6C02B3F /* PhotoPickerBaseViewCell.swift */,
+				171EDB746D15CD56FA10972F35D1C193 /* PhotoPickerLimitCell.swift */,
+				09402F6CEB7D647271AE78F6C977D436 /* PhotoPickerSelectableViewCell.swift */,
+				AE626C258769896D3F885021684B2445 /* PhotoPickerViewCell.swift */,
+				EA1CE862BFAAFC16F1F50C6A085D2643 /* PhotoPickerWeChatViewCell.swift */,
+				843530C45C144D2E919C5580EE70B3EB /* PhotoPreviewViewCell.swift */,
+				05C27CCA87F88B9447B3D2CCC6248B00 /* PickerCameraViewCell.swift */,
+				6B6C58294F53AD843AD34D13A3858BD9 /* PreviewLivePhotoViewCell.swift */,
+				628580CEAD0477046B93D34B618FFD46 /* PreviewPhotoViewCell.swift */,
+				F35C62DBD4531C2DE234CEE809746FF2 /* PreviewVideoControlViewCell.swift */,
+				5F3FB71618FCAD1CC240970DC52C9C30 /* PreviewVideoViewCell.swift */,
+				68921008B353EAEA8C3667A08D5380AC /* Album */,
+			);
+			name = Cell;
+			path = Cell;
+			sourceTree = "<group>";
+		};
+		BA25860585C3DBB57A68A9A5CE53282F /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				468E17524E837EEBB9EC1AE8A505C51E /* HXBaseViewController.swift */,
+			);
+			name = Controller;
+			path = Sources/HXPhotoPicker/Core/Controller;
+			sourceTree = "<group>";
+		};
+		BA4F31F07263C99FC76E66D632A59F09 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E52F34412E6BC30A55E934FC48826153 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		BDEB4C3A010CBE10277C6DBB1C9DA53D /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				A82827B6C52320B77F552F799EC0065A /* HXPhotoPicker.swift */,
+				E6FA3F9490470ED48FB1A42B1280BF59 /* Config */,
+				BA25860585C3DBB57A68A9A5CE53282F /* Controller */,
+				9A1F42BBC84215E9FA13AE850EFA3C73 /* Extension */,
+				120AD946F768AD52DB1F8837A540806C /* Model */,
+				0D909C8E2A09B40F62336DD6789A7E2B /* Util */,
+				FB72381B611A15F9DB52A259A43F5E96 /* View */,
+			);
+			name = Core;
+			sourceTree = "<group>";
+		};
+		C3EA5ACA5B6FD6DDC26E70C3D13BDF1F /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				75DF71B938734B157E3A10BBEA47E79E /* Pods-HXPhotoPickerExample */,
+				944E9F05D883026F23119A657A070688 /* Pods-SwiftUIExample */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		C735A79818DDE2B7EF2496144DAA7761 /* VideoPlayer */ = {
+			isa = PBXGroup;
+			children = (
+				39D3E958BEE1D734DD0A9180882CB1CB /* PlayButton.swift */,
+				FBAE4693082DEA158E5FD87570E20A0E /* SliderView.swift */,
+				521CD26A228D1E6726741353CCBBE3A6 /* VideoPlayerView.swift */,
+				BA4AAD1AF772F5EAEBA30AFD8F9DCE54 /* VideoPlaySliderView.swift */,
+			);
+			name = VideoPlayer;
+			path = VideoPlayer;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				0DC0F168417E4BE647504F6C438DA31D /* Development Pods */,
+				BA4F31F07263C99FC76E66D632A59F09 /* Frameworks */,
+				3E7B26B9033008236FC1178549F89D5A /* Products */,
+				C3EA5ACA5B6FD6DDC26E70C3D13BDF1F /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		DF6BC0746703C0736C09B962A755CDF2 /* ProgressHUD */ = {
+			isa = PBXGroup;
+			children = (
+				6B514247B7EC6ADA33BDE3FD820CE8CB /* ProgressCircleView.swift */,
+				0D834754E64766CAD5829B2FCD38266C /* ProgressCricleJoinView.swift */,
+				EAC19E29C0E90A5557054B61400EA7A8 /* ProgressHUD.swift */,
+				41D728F603F1DC8BDE4E64BEF501D3F4 /* ProgressImageView.swift */,
+				2CCE884AA86C45892EB002E838B51AC3 /* ProgressIndefiniteView.swift */,
+			);
+			name = ProgressHUD;
+			path = ProgressHUD;
+			sourceTree = "<group>";
+		};
+		DFEB86B1FC31309F2A3762FB53DE95D0 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				3B23EA61604C1FB7B3393C962208A5CA /* PhotoFetchData.swift */,
+				9945C0951730635161FA3967849CFDDA /* PhotoPickerData.swift */,
+			);
+			name = Data;
+			path = Sources/HXPhotoPicker/Picker/Data;
+			sourceTree = "<group>";
+		};
+		E52F34412E6BC30A55E934FC48826153 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				CA0FA23181E1B0F518C7A51B4343E598 /* Foundation.framework */,
+				6955F08988CC12E37BD1F81EEC8989F0 /* Photos.framework */,
+				E4C4C22A0FB5ACB79DC6700191E54B09 /* PhotosUI.framework */,
+				36A40A4132BAAA6ECA9020806AA973BF /* UIKit.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		E6FA3F9490470ED48FB1A42B1280BF59 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				CFD4FD1BFF629445646F8462FA3AE966 /* HXImageViewProtocol.swift */,
+				AC4BE198B105802D5BCCFCF7A4EF60DD /* ImageViewConfig.swift */,
+				385428DD84821280089242509F23F79D /* PhotoDebugLogsConfig.swift */,
+				D1F0448C1A1C4DE81916433109E7F4ED /* PhotoHUDConfig.swift */,
+				BC7C053143475BA2D44A2DACC39C5A27 /* PhotoHUDProtocol.swift */,
+				AAA646EF6F8E7F9068EFAAC45AF279A4 /* SelectBoxConfiguration.swift */,
+			);
+			name = Config;
+			path = Sources/HXPhotoPicker/Core/Config;
+			sourceTree = "<group>";
+		};
+		E73B05A257418333B19206C4EF978688 /* LocalAsset */ = {
+			isa = PBXGroup;
+			children = (
+				83E7797714FC21A62BAF39D5EFF4F169 /* LocalAsset.swift */,
+				8B2CFB25EAF690366E99DE8FA914E8F0 /* NetworkAsset.swift */,
+			);
+			name = LocalAsset;
+			path = LocalAsset;
+			sourceTree = "<group>";
+		};
+		EA03A8621BA29B79784EAF455D2D9996 /* Photo */ = {
+			isa = PBXGroup;
+			children = (
+				AF0F8612D9B412D884CF0371142DACF6 /* PhotoBaseViewController.swift */,
+				57E1641D9E661475788C6FE270CFAE0D /* PhotoPickerController.swift */,
+				6E198675377DA39CC05583D7032FA950 /* PhotoPickerController+Internal.swift */,
+				2141539B3C0EBC1F49CD6B3762CA5703 /* PhotoPickerController+PHPhotoLibrary.swift */,
+				D5DC8FFA3008D62F482403AC5733CD51 /* PhotoPickerController+PickerData.swift */,
+				A0DD5DCC63B7C883CD9843704FDC1B6E /* PhotoPickerController+Transitioning.swift */,
+				9D314E26481D830ED5461E851BE6CF16 /* PhotoPickerControllerProtocol.swift */,
+				99B2AF70352CAFCF74F5CEBDD94B44DF /* PhotoSplitViewController.swift */,
+			);
+			name = Photo;
+			path = Photo;
+			sourceTree = "<group>";
+		};
+		F2AFAF143B26DE23A7CFA05FC93CB824 /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+				25EDCBEDE15E8374B25D160F72E004E4 /* Picker+Array.swift */,
+				8730145A6F91A5AEE22C151043F5E8A9 /* Picker+ConfigExtension.swift */,
+				5C2325D3D9A329D2C9FD467FF0BB2518 /* Picker+Int.swift */,
+				4EBBE0A6BB7C3CC6F1864AA97DAA70CB /* Picker+PHAsset.swift */,
+				0497271D5D5F6180D99BCE7A6B6DE101 /* Picker+PHAssetCollection.swift */,
+				13FA6965F96BF88F2B9C1509E3018706 /* Picker+PhotoAsset.swift */,
+				EABAA43EE94D1622C30E03E83DA952BD /* Picker+UIImageView.swift */,
+				9C63642984935E320AA2CC7BEF74C6E7 /* Picker+UIViewController.swift */,
+			);
+			name = Extension;
+			path = Sources/HXPhotoPicker/Picker/Extension;
+			sourceTree = "<group>";
+		};
+		F34981499FCF8FE718986295B0295382 /* ToolBar */ = {
+			isa = PBXGroup;
+			children = (
+				C9BCC60D1DB199588D8449F86FC88281 /* PhotoToolBar.swift */,
+			);
+			name = ToolBar;
+			path = ToolBar;
+			sourceTree = "<group>";
+		};
+		FB72381B611A15F9DB52A259A43F5E96 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				C65309835B12DE0F75F79920C00A4D90 /* HXCollectionView.swift */,
+				42A13E0B3BDF4DFD556BC5C481742CAF /* HXTableView.swift */,
+				54645E0A7532A357ABCC9FC9B934122F /* SelectBoxView.swift */,
+				DF6BC0746703C0736C09B962A755CDF2 /* ProgressHUD */,
+				C735A79818DDE2B7EF2496144DAA7761 /* VideoPlayer */,
+			);
+			name = View;
+			path = Sources/HXPhotoPicker/Core/View;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		682D044A210F3890DCC0F97B1C2E9073 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB923184DA7A27166E0BE5BFD8ABB5E3 /* Pods-HXPhotoPickerExample-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6E2A51D43E6F257C05388E364E080977 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FCA42B7A92217CFACDD1A94D7C1F390A /* HXPhotoPicker-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CFFB0F68D1BF47AEE1B17B4867D6BA7D /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				34C6608DB923395C2179F114D97357BB /* Pods-SwiftUIExample-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		4A04CD391AA4051BA344312125D5AAD5 /* HXPhotoPicker-HXPhotoPicker_Privacy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0262E4D4920B6EC347A0D54804929013 /* Build configuration list for PBXNativeTarget "HXPhotoPicker-HXPhotoPicker_Privacy" */;
+			buildPhases = (
+				C2CDE4110CA2B262163C676FE0CC001C /* Sources */,
+				BC298CA6EF635DBFC8407C5E73AC99BB /* Frameworks */,
+				6AEFF28137A8B978CF28377FAB41792B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "HXPhotoPicker-HXPhotoPicker_Privacy";
+			productName = HXPhotoPicker_Privacy;
+			productReference = 07FCAF745F3EEC27684AB03948F3A3EE /* HXPhotoPicker-HXPhotoPicker_Privacy */;
+			productType = "com.apple.product-type.bundle";
+		};
+		A789CAECB4874B339CB9138C8D06F7E2 /* Pods-SwiftUIExample */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4A3291E97BA288269A89BE1DC74EB1E7 /* Build configuration list for PBXNativeTarget "Pods-SwiftUIExample" */;
+			buildPhases = (
+				CFFB0F68D1BF47AEE1B17B4867D6BA7D /* Headers */,
+				FEDA6A012B29FB424DE591D77A595885 /* Sources */,
+				5889112967D322B8AE0E1104D429FCDD /* Frameworks */,
+				D76F6D473A9007C357751122C66D02A4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Pods-SwiftUIExample";
+			productName = Pods_SwiftUIExample;
+			productReference = DAD26A10057045149A5D17B48925BA7A /* Pods-SwiftUIExample */;
+			productType = "com.apple.product-type.framework";
+		};
+		D1D724522871333DBFA94E79471AC4FE /* Pods-HXPhotoPickerExample */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B08D194CE1346A5B997F26CF3E787B82 /* Build configuration list for PBXNativeTarget "Pods-HXPhotoPickerExample" */;
+			buildPhases = (
+				682D044A210F3890DCC0F97B1C2E9073 /* Headers */,
+				D45C5D750935E36D8A781F7560649A4C /* Sources */,
+				4DD0112507F6C870BE1784AB72226850 /* Frameworks */,
+				2ADD58A78C082F853573EDBB21B34E35 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				10F47E827E8A41D6E0B6AD49D8954B1D /* PBXTargetDependency */,
+			);
+			name = "Pods-HXPhotoPickerExample";
+			productName = Pods_HXPhotoPickerExample;
+			productReference = E7FACF0656056AFACF2C82D01BD89750 /* Pods-HXPhotoPickerExample */;
+			productType = "com.apple.product-type.framework";
+		};
+		F8051AA643C524FA4E210DD0E6E62332 /* HXPhotoPicker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9DA0C1B5FFADB9F9B561227AB29E37AC /* Build configuration list for PBXNativeTarget "HXPhotoPicker" */;
+			buildPhases = (
+				6E2A51D43E6F257C05388E364E080977 /* Headers */,
+				96F24AF51E68B4EA494A40D1BAD90CE9 /* Sources */,
+				650254BCA5C8C1F2A4BA06F705C34DCA /* Frameworks */,
+				3A9274218418D21AE6F4C6EE9368E8A7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6DEE385659B927F9A3E6E4D6B12AE025 /* PBXTargetDependency */,
+			);
+			name = HXPhotoPicker;
+			productName = HXPhotoPicker;
+			productReference = 24DDD4A0849B06C0942057220E1E81B2 /* HXPhotoPicker */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3E7B26B9033008236FC1178549F89D5A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F8051AA643C524FA4E210DD0E6E62332 /* HXPhotoPicker */,
+				4A04CD391AA4051BA344312125D5AAD5 /* HXPhotoPicker-HXPhotoPicker_Privacy */,
+				D1D724522871333DBFA94E79471AC4FE /* Pods-HXPhotoPickerExample */,
+				A789CAECB4874B339CB9138C8D06F7E2 /* Pods-SwiftUIExample */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2ADD58A78C082F853573EDBB21B34E35 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A9274218418D21AE6F4C6EE9368E8A7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				76B69EC3BF8FA21F7B036A59281C4ED8 /* HXPhotoPicker.bundle in Resources */,
+				F6EDAD3E208CA23B750C2F06DC802D83 /* HXPhotoPicker-HXPhotoPicker_Privacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6AEFF28137A8B978CF28377FAB41792B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF84FF6DD787C5865C1B871314AB16CB /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D76F6D473A9007C357751122C66D02A4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		96F24AF51E68B4EA494A40D1BAD90CE9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EBD1FF3B318A794655BF5FDF75F286B9 /* AlbumGlassTitleView.swift in Sources */,
+				6F7BFAE953ED3291B262CFB5CE8FCC79 /* AlbumListConfiguration.swift in Sources */,
+				406A3001F1F180D444FE0B23EA733665 /* AlbumListView.swift in Sources */,
+				DF783CC211CEB2B123FD917F674B5E5A /* AlbumSectionHeaderView.swift in Sources */,
+				FC911138341FFF0A809AB292A9EE9277 /* AlbumTitleView.swift in Sources */,
+				83AD32674446DCDCB79D5A8180AD0047 /* AlbumTitleViewConfiguration.swift in Sources */,
+				4667882158E5BB6729C301F58A82B77E /* AlbumViewBaseCell.swift in Sources */,
+				E3A5D5B45F01BEF8D7CB6C2CF809F5CC /* AlbumViewCell.swift in Sources */,
+				896921070E52734B65DE731EA6D53AAD /* AlbumViewController.swift in Sources */,
+				FB4A4679C35F8DE387A56B063323D843 /* AppearanceStyle.swift in Sources */,
+				A8C131E3929F9B82CA2AFDE24668ECD0 /* ArrowView.swift in Sources */,
+				3C069BAE491858C9AD1AE3170D387909 /* ArrowViewConfiguration.swift in Sources */,
+				6A95FD422374EABAC0B515D89044FD10 /* AssetError.swift in Sources */,
+				296A34BF65B07AFB3007D71EF99CB9DD /* AssetManager.swift in Sources */,
+				5F4D708C05A298388EEF55AC7C900CB1 /* AssetManager+Asset.swift in Sources */,
+				AC84E882A9097725B55313C255A5073A /* AssetManager+AVAsset.swift in Sources */,
+				778E94EF3E3BF12A2BFA3F679E4EF36A /* AssetManager+AVAssetExportSession.swift in Sources */,
+				FFCED2AD73E3100C201D05BB142F9CCF /* AssetManager+Image.swift in Sources */,
+				D30AC11B283F9C93CD18FBF7061738A5 /* AssetManager+ImageData.swift in Sources */,
+				DD5AD21E115B748C1123B5F2268378C8 /* AssetManager+ImageURL.swift in Sources */,
+				C3BAC77B645B4A706BDDA048AB54AA79 /* AssetManager+LivePhoto.swift in Sources */,
+				E4199618113EBABF13F7AED5E3A52F51 /* AssetManager+LivePhotoURL.swift in Sources */,
+				845FDE4D43A9AA5BD051793F151CC77E /* AssetManager+PlayerItem.swift in Sources */,
+				3969CEA2FEB2DF213DF888CDC87CE845 /* AssetManager+VideoURL.swift in Sources */,
+				ED26A49AFF05258017698CBC5C38C8F6 /* AssetPermissionsUtil.swift in Sources */,
+				78473ADC4F2CBED7DB88A217D21BF5EB /* AssetResult.swift in Sources */,
+				EBB9E080D9387ABF0608773958ACD7F6 /* AssetSaveUtil.swift in Sources */,
+				C11136AE4862768E9528BB527C73A7CC /* AssetURLResult.swift in Sources */,
+				35D4842DC35BED5ACD16062B426DAD6D /* CaptureVideoPreviewView.swift in Sources */,
+				640D5C9F797AE245B065D8A880204A31 /* Core+AVAsset.swift in Sources */,
+				6F315B04E6A86E1C8839D8A7AD4D8674 /* Core+Bundle.swift in Sources */,
+				0A54136687E6CE293019FF67C37A8A4D /* Core+CALayer.swift in Sources */,
+				9DD789F05A31B6529023D65D450E1AEA /* Core+CGFloat.swift in Sources */,
+				4E5EC8D1AD3028AD8BF8E355F698162D /* Core+Data.swift in Sources */,
+				C1B00DDBBA8445C3E2885C6D26B7C932 /* Core+Dictionary.swift in Sources */,
+				8C038D5BDC49A5A8EA522EB087C4DBFA /* Core+FileManager.swift in Sources */,
+				B693E1CC1D408C8E5460CC7AD045E654 /* Core+LayerRTLFrame.swift in Sources */,
+				E88F96BC29680A1C30EB74F98AA1252A /* Core+NSObject.swift in Sources */,
+				4F65D2169C470F574CAE0033DF2C9726 /* Core+String.swift in Sources */,
+				BAF1AD2B2877CB955B5CC5BAB052A748 /* Core+UIApplication.swift in Sources */,
+				3B1C40A1E64B6E41707E2983C7C7CA8B /* Core+UIBarButtonItem.swift in Sources */,
+				10C99A78456DF4CF08FD6A6DE111BF47 /* Core+UICollectionView.swift in Sources */,
+				447B8FFD9EA2AE32DBFADDB7C784E807 /* Core+UIColor.swift in Sources */,
+				C2600644179C322E87BD070BFAF9E1A6 /* Core+UIDevice.swift in Sources */,
+				5DB66860F19A7D971B64E7A9A6F4CFC1 /* Core+UIFont.swift in Sources */,
+				2383360DBF0B338ACA44809FDAA0996D /* Core+UIImage.swift in Sources */,
+				F5552590062AD4AEB3D8ACAAC5660BD3 /* Core+UIImageView.swift in Sources */,
+				94342C8850574977E263DF2862AE947E /* Core+UILabel.swift in Sources */,
+				D2483A2032679770B8CE2B9FD292BBB3 /* Core+UITableView.swift in Sources */,
+				E9293C6EB0F627F73618A601696303B2 /* Core+UIView.swift in Sources */,
+				C3D3EB17144931EB86B01D54283A8AE6 /* Core+UIViewController.swift in Sources */,
+				70DDA0ABADA7FB20F353DB324FF63939 /* Core+UIViewRTLFrame.swift in Sources */,
+				A99F6A55864B591F66E2A07CBFBF1EDD /* Core+URL.swift in Sources */,
+				13A7687A7B95184C928A89B9FE566DEA /* CustomLanguage.swift in Sources */,
+				765CDFDE64D649635DA5E9B652D183CD /* DeniedAuthorizationView.swift in Sources */,
+				6E2D03CC4556E14D2F90154C827842C9 /* EmptyView.swift in Sources */,
+				C44914F1EB3F95B700C1FE67221EE23C /* EmptyViewConfiguration.swift in Sources */,
+				47410A40960E1ECA311BB5D44C658459 /* ExportPreset.swift in Sources */,
+				F3C3AA4B6E674997DF72ACCC9FF9E833 /* HXBaseViewController.swift in Sources */,
+				68E8EC98D5C76D846E8B8D984C7B6919 /* HXCollectionView.swift in Sources */,
+				4E91935EFDA5DCD1F667D4660F735E63 /* HXImageViewProtocol.swift in Sources */,
+				2D4169AE49C824D0E4FF6FA5827E02BA /* HXLog.swift in Sources */,
+				5FF942D7A7FFC7C6DC4CEB63A87AA562 /* HXPhotoPicker.swift in Sources */,
+				1E4C84B76ED124E68607555110AAB619 /* HXPhotoPicker-dummy.m in Sources */,
+				648B2B65943AA1BA25050E34CA35880C /* HXTableView.swift in Sources */,
+				286D90C9096EC6A09F8AED580A273C58 /* ImageContentType.swift in Sources */,
+				E3F55D840D21B53B011B6E31E783B21F /* ImageResource.swift in Sources */,
+				BFA1F3499C46EA4F2A893AF90AC2460D /* ImageViewConfig.swift in Sources */,
+				5333BCF5F856A6696A25B3CA5BD190D8 /* IndicatorType.swift in Sources */,
+				B58B4ABBD20754EB2D47B3E903499584 /* LanguageType.swift in Sources */,
+				1B973DF1324102342CB6513C56770B6F /* LivePhotoError.swift in Sources */,
+				8A97DF4C7756723D75C13A6F6041D3EA /* LocalAsset.swift in Sources */,
+				4A1F0E80DA5F11197704465E92EF75D8 /* NetworkAsset.swift in Sources */,
+				1879B49A626C3C1CB95D272156199739 /* NotAuthorizedConfiguration.swift in Sources */,
+				352F255DA3924FD96E91E293B2420247 /* PhotoAlbumCollectionCell.swift in Sources */,
+				CC7C6366890FA99CB1E66B6D8511E4FC /* PhotoAlbumCollectionViewCell.swift in Sources */,
+				DB276CB0BC647E3C9327A198C1854A07 /* PhotoAlbumController.swift in Sources */,
+				A7E286483242662AC12493FDE77D78E2 /* PhotoAlbumControllerConfiguration.swift in Sources */,
+				FCBD89E796E0FC12F1A54EDC07FAB92D /* PhotoAlbumHeaderView.swift in Sources */,
+				3426D9495D6E7DAED481C91A04031CB2 /* PhotoAlbumList.swift in Sources */,
+				F4B864F501B57F467019B24BA12424B6 /* PhotoAlbumViewCell.swift in Sources */,
+				168FB9E09A2378BE6848EDBF5A12CF4C /* PhotoAlbumViewController.swift in Sources */,
+				A2F4F7E5520F4F457DCDFF241D1549AF /* PhotoAsset.swift in Sources */,
+				5F38F78D3B5459A918F571A1ADF0655A /* PhotoAsset+Codable.swift in Sources */,
+				A0989A5383BFE24AB594E5F3024BEEF9 /* PhotoAsset+Editor.swift in Sources */,
+				A09053539A0786A8AFDB5ED32F7791B2 /* PhotoAsset+Equatable.swift in Sources */,
+				41A77E4D4ED3BFB1E9C20AE990F7DAA5 /* PhotoAsset+FileSize.swift in Sources */,
+				3C59C0B950877B213BC28349AB7E76B7 /* PhotoAsset+Image.swift in Sources */,
+				8E855F0F5D904788154D9D4944DEFCDD /* PhotoAsset+Local.swift in Sources */,
+				3493A26C6EEB459578C901F8D63B6221 /* PhotoAsset+Network.swift in Sources */,
+				65DA089129A83F68CE9095961388602B /* PhotoAsset+Request.swift in Sources */,
+				D658BBE281939537DB2D7E8D1F04A2C3 /* PhotoAsset+URL.swift in Sources */,
+				F8683C239A42BA0AA851EED9C449D262 /* PhotoAsset+Video.swift in Sources */,
+				BBAAFC76E7F87E21519F580673092954 /* PhotoAssetCollection.swift in Sources */,
+				C344579A014645571D5F5A4F3826BCD5 /* PhotoBaseViewController.swift in Sources */,
+				73DE7340B9E46B3994A4794C925CD714 /* PhotoBrowser.swift in Sources */,
+				E0AC5C5B7910743269ABC92ED8CC4E8C /* PhotoBrowserAnimationTransitioning.swift in Sources */,
+				8E3B7CB6CDDC8A189F7FDB4AAD531057 /* PhotoBrowserAnimator.swift in Sources */,
+				EDC0AC09881EF268EBF6D29022708FBD /* PhotoBrowserInteractiveAnimator.swift in Sources */,
+				1FB72AE8E5140C898BA3799A96E2DD00 /* PhotoBrowserInteractiveTransition.swift in Sources */,
+				558666331D5BD2602B8B9097F8ED34FE /* PhotoControllerEvent.swift in Sources */,
+				AC340D354482EB209FD2BF313DF54687 /* PhotoDebugLogsConfig.swift in Sources */,
+				EC501CD48A0F4B9E94B4E613608FFC42 /* PhotoDeniedAuthorization.swift in Sources */,
+				0B0B979D04CFDF307533462F5DA2139B /* PhotoError.swift in Sources */,
+				8051F3B873A01B8209AB7FF4EEDED21B /* PhotoFetchAsset.swift in Sources */,
+				E69011D794EF73D7B16FD3E4536FDB2E /* PhotoFetchAssetCollection.swift in Sources */,
+				2694E685181673F475F0C3C42BC7BDB7 /* PhotoFetchData.swift in Sources */,
+				52E2336DA7EF08F9425CCC1B31AE6AB8 /* PhotoHUDConfig.swift in Sources */,
+				EA456E59D8D63D7CA2DE81520138B015 /* PhotoHUDProtocol.swift in Sources */,
+				29BD5F0C88E54FCF34A17A805CFC9135 /* PhotoImageCancelItemView.swift in Sources */,
+				14A51F95BC62B2796BF592B3A47A5BF1 /* PhotoListCellConfiguration.swift in Sources */,
+				C37C0BDCB48086B3CE3EB35128655FEC /* PhotoListConfiguration.swift in Sources */,
+				D51D843D8CE2A3B6C6CE31BB79049436 /* PhotoLoadingView.swift in Sources */,
+				803873EDAE4FA84DBDBA286056406146 /* PhotoManager.swift in Sources */,
+				D8E4580DE308FDFDB7E662F714F99C2F /* PhotoManager+Download.swift in Sources */,
+				214F750966465066F1BBB7183A076DA3 /* PhotoManager+Language.swift in Sources */,
+				8D40E0CD8C04B492D02C01DC34B4C531 /* PhotoMyAlbumViewController.swift in Sources */,
+				FED4F92101BF29BA05339EB014CBAAB6 /* PhotoNavigationItem.swift in Sources */,
+				DA560E349C6A874D1AAE66C7D95FB0C9 /* PhotoPanGestureRecognizer.swift in Sources */,
+				42D76C501B4A6A7ACF0A839F03A5933A /* PhotoPeekViewController.swift in Sources */,
+				B053D3AA018C81D844585AA635CA308D /* PhotoPermissionPromptView.swift in Sources */,
+				DE20993482B0F9C830BEA5ECFCD24993 /* PhotoPickerBaseViewCell.swift in Sources */,
+				71001A8BDF461378E04D6FFBD35BC26A /* PhotoPickerBottomNumberView.swift in Sources */,
+				62A7F6B74367F184F6DB48DE2C076BE9 /* PhotoPickerController.swift in Sources */,
+				525A3384773BAB78D7BF7B35DDBA8C65 /* PhotoPickerController+Internal.swift in Sources */,
+				E6475AB53DCC71915F26BE522F26A8C7 /* PhotoPickerController+PHPhotoLibrary.swift in Sources */,
+				EC143B221443827B9731FB2A77125B6E /* PhotoPickerController+PickerData.swift in Sources */,
+				315F682FB326E59F7C26C4C00B46CA0F /* PhotoPickerController+Transitioning.swift in Sources */,
+				3A25DB51C018B73B1021A7D6FC04EE6C /* PhotoPickerControllerAnimationTransitioning.swift in Sources */,
+				5EECAE51D10757E08B1133E26F65D315 /* PhotoPickerControllerAnimator.swift in Sources */,
+				5D8EAC240D1F58B570D1F66C70EA0079 /* PhotoPickerControllerFectch.swift in Sources */,
+				D5CC3325113AFEF8935FB887082F114B /* PhotoPickerControllerInteractiveAnimator.swift in Sources */,
+				51EBD8BA268037AEB1C97ED5EE7BC9AE /* PhotoPickerControllerInteractiveTransition.swift in Sources */,
+				CF0838E8475C3D917CB8CCD1DE9D6B8F /* PhotoPickerControllerProtocol.swift in Sources */,
+				67FAA629DDD0404C0A38D8C01397090E /* PhotoPickerData.swift in Sources */,
+				CC5E5B6363216B888CA3E2FB0AD1FCFD /* PhotoPickerDataStatus.swift in Sources */,
+				BC253CFF6477A24773A05B6861B3CFB9 /* PhotoPickerFilterItemView.swift in Sources */,
+				B70E077FACBA2987988AF58B8556DB11 /* PhotoPickerFilterViewController.swift in Sources */,
+				20C4FD4EEDA43423A5B21D1C926C0E32 /* PhotoPickerFinishItemView.swift in Sources */,
+				9810CD4B8395EADB39EC6246462D7D21 /* PhotoPickerLimitCell.swift in Sources */,
+				802529D055A44AFD90061A77EEDF2AA9 /* PhotoPickerList.swift in Sources */,
+				B0ED7D47F5AD0476D376DBCADA624E57 /* PhotoPickerListAssets.swift in Sources */,
+				B107F63D697642BD1D9D77DAD0E25EB3 /* PhotoPickerListCollectionView.swift in Sources */,
+				55EC40C513DE991CF68E15587D26ADA7 /* PhotoPickerListCondition.swift in Sources */,
+				6E49B21E60A01266718907AE15BDF963 /* PhotoPickerListConfig.swift in Sources */,
+				A82FF37A503FB4858B66B072F0D48A79 /* PhotoPickerListFectchCell.swift in Sources */,
+				9742DCA07F3FBE067EAD8577C265B472 /* PhotoPickerListSwipeSelect.swift in Sources */,
+				F05072618FE1E5D76ABECD8A08DB92A6 /* PhotoPickerListViewController.swift in Sources */,
+				9810E07EA4626B0BA76964878EB3BF42 /* PhotoPickerNavigationTitle.swift in Sources */,
+				29156CD6FA844E0174BC3239BF33E366 /* PhotoPickerPageViewController.swift in Sources */,
+				67DFFB74F8B455427EA59C28FC1796E7 /* PhotoPickerSelectableViewCell.swift in Sources */,
+				97D676403745148D164FA186FE430160 /* PhotoPickerSwitchLayout.swift in Sources */,
+				D46C4F5291427EC540A2AC09C0BDB25E /* PhotoPickerView.swift in Sources */,
+				0CAA50E52D200B184C9E31971987B237 /* PhotoPickerView+Asset.swift in Sources */,
+				2635FC53518CF36EE8A4E460DDFD872B /* PhotoPickerView+Camera.swift in Sources */,
+				A90C8990B9C5CACC4E7986D3ECA44921 /* PhotoPickerView+Cell.swift in Sources */,
+				E3513C83594944061ACA294248ED11AF /* PhotoPickerView+CollectionView.swift in Sources */,
+				A601C2A168A71817FAC0C644EF05C834 /* PhotoPickerView+Editor.swift in Sources */,
+				2E8A4A52091B81F6A44B14C079C130BA /* PhotoPickerView+Function.swift in Sources */,
+				FF8A42B71521AD753622D380807D4464 /* PhotoPickerView+Preview.swift in Sources */,
+				5EB206F78C4F234F5FA21C31AF29F4E0 /* PhotoPickerViewCell.swift in Sources */,
+				E1DE7EA4CCD88419A4203774953BCE60 /* PhotoPickerViewController.swift in Sources */,
+				2C09D6CBB4CDDAF897CFD505863C67BE /* PhotoPickerViewController+AlbumView.swift in Sources */,
+				5314BCCB26CF3F7A7616165CC37BDD73 /* PhotoPickerViewController+Camera.swift in Sources */,
+				C597D8663148AD36801AEE00A3E232E3 /* PhotoPickerViewController+Editor.swift in Sources */,
+				554EBAF1E8661C58D0D3860DCEF00DB9 /* PhotoPickerViewController+FetchAsset.swift in Sources */,
+				B90AAD270CC79BA74F843688A3106F57 /* PhotoPickerViewController+PhotoList.swift in Sources */,
+				2207C952A5D50AC8E73E65B8F3C946D8 /* PhotoPickerViewController+Preview.swift in Sources */,
+				508066AC07E0E89A066E05874125238B /* PhotoPickerViewController+Toolbar.swift in Sources */,
+				E14998C8B38477D4DAEFA94C6DA268CC /* PhotoPickerViewProtocol.swift in Sources */,
+				36A9B1FAF849F3F994C58FC1787228F8 /* PhotoPickerWeChatViewCell.swift in Sources */,
+				11D36499E072F6538C9EB0D605A8EB1A /* PhotoPreviewContentLivePhotoView.swift in Sources */,
+				B0EF5AFDFD3F0324B44A6C29BDD67E21 /* PhotoPreviewContentPhotoView.swift in Sources */,
+				2244A441F21E973B939D77F66181678B /* PhotoPreviewContentVideoView.swift in Sources */,
+				B6F0E572B8BA81AE89D26CDFC53D56A2 /* PhotoPreviewContentViewProtocol.swift in Sources */,
+				90F7633A05DEC561AE8B319FFE078431 /* PhotoPreviewListView.swift in Sources */,
+				6FED5EBD8B824CCC0046488463D1FA5B /* PhotoPreviewListViewCell.swift in Sources */,
+				1F2A3535AE5957E5CEE28BB85FCD2F2C /* PhotoPreviewListViewLayout.swift in Sources */,
+				D352F1CB68B76D37A3E06ED1CA6DFC2D /* PhotoPreviewSelectedView.swift in Sources */,
+				820446A1DE059CC5D7EDAC711155B66C /* PhotoPreviewSelectedViewCell.swift in Sources */,
+				C62CEFCF0CA3F6A5CA0D4BBA1195EB00 /* PhotoPreviewVideoView.swift in Sources */,
+				7A07470FF6C97543C407897C846448BF /* PhotoPreviewViewCell.swift in Sources */,
+				91BA8AB32CC80DE87B78A5D74FF100FB /* PhotoPreviewViewController.swift in Sources */,
+				62B275994A6566EC8275D1E0A838189E /* PhotoPreviewViewController+CollectionView.swift in Sources */,
+				CAB0F6CCA4088D8E6770C1F1AB5A3D1C /* PhotoPreviewViewController+Editor.swift in Sources */,
+				746B2FD83F55B2B2F97605D546144DB8 /* PhotoPreviewViewController+NavigationController.swift in Sources */,
+				A9AAC478A54D6897176850E1CD8EAD4C /* PhotoPreviewViewController+SelectBox.swift in Sources */,
+				1DDFCC913FC2135A951B3D11B0E3AEF5 /* PhotoPreviewViewController+Toolbar.swift in Sources */,
+				43AE5D456756070E78D4D037A016B793 /* PhotoPreviewViewControllerProtocol.swift in Sources */,
+				2BD40ED2A9BF47AC62B6F537689D3849 /* PhotoSplitViewController.swift in Sources */,
+				56FC6B31222FA8A6DF1961E8E2A52FF3 /* PhotoTextCancelItemView.swift in Sources */,
+				760BB1A123A4DCD30852F70DAD30B8B4 /* PhotoThumbnailView.swift in Sources */,
+				A333161686C9A4EED3C598ECE93B75B3 /* PhotoToolBar.swift in Sources */,
+				4E10D172FCF39CF610CA3C3B2B8648DF /* PhotoToolBarEmptyView.swift in Sources */,
+				813C317C63C2583B8A8F4C3180C641B9 /* PhotoToolBarGlassView.swift in Sources */,
+				8C578B275FB99FDDB976FA2A95C5B49D /* PhotoToolBarView.swift in Sources */,
+				EE169D28D638D901BE6E705D97F0A63D /* PhotoTools.swift in Sources */,
+				EFD027A299EDD21899AEC1E931E1B923 /* PhotoTools+Alert.swift in Sources */,
+				7772927F97A2E4E2C5C3FC25C56AE69F /* PhotoTools+Camera.swift in Sources */,
+				13DE826898EA25ABABE5781B39393160 /* PhotoTools+File.swift in Sources */,
+				AC029ED3BAA0BF5F09A8D5EBB91A19E3 /* Picker+Array.swift in Sources */,
+				65F086A7F6EE5F7750EF06D8CB4F8135 /* Picker+ConfigExtension.swift in Sources */,
+				EFE277EBC8A86A96EB03BF4C68D906A6 /* Picker+Int.swift in Sources */,
+				27C9F8542B0C4C6D18526CBF372CC56B /* Picker+LivePhotoTools.swift in Sources */,
+				E7401C9B64E9E326C386C03B943C608B /* Picker+PHAsset.swift in Sources */,
+				E66181AC9C8BEE847CDF5AA304F15E51 /* Picker+PHAssetCollection.swift in Sources */,
+				B00B962C0B9F147719BBBDFA52805E1A /* Picker+PhotoAsset.swift in Sources */,
+				9FF5D166FAD89FA99CA3314B6FE7BF95 /* Picker+PhotoManager.swift in Sources */,
+				83ED5B324B0F4A3011111ADB49C9DE73 /* Picker+PhotoTools.swift in Sources */,
+				DFA0FF4CE65775D7045D82F1503F1C14 /* Picker+UIImageView.swift in Sources */,
+				6EEEE785E5271FF1578D83F9904F930C /* Picker+UIViewController.swift in Sources */,
+				EDD3B05DD62EE3B75F4197B0C0D44D8A /* PickerBottomViewConfiguration.swift in Sources */,
+				BA0FC661AE7877816986DDA6A9E475B8 /* PickerCameraViewCell.swift in Sources */,
+				3B4202DDBDA11D7B08F740F3A418E10C /* PickerConfiguration.swift in Sources */,
+				9761984C5070AF3EF35336B3F0AD899D /* PickerInteractiveTransition.swift in Sources */,
+				225F8FADF0135063FAF6C6291926287C /* PickerManager.swift in Sources */,
+				98FBE5316AE3751D92C2E23E7EB69F62 /* PickerResult.swift in Sources */,
+				2F71810CDD4B5D899B755C0340C450A1 /* PickerTransition.swift in Sources */,
+				C5986D24644BFA95BEE5E3526518D475 /* PickerTypes.swift in Sources */,
+				5A9AA89DF12BF278291F0E84F7F3BA42 /* PlayButton.swift in Sources */,
+				9212753F1021C45ADECF45F07E757EDF /* PreviewLivePhotoViewCell.swift in Sources */,
+				E9139ADD8694248F5B75766414E03E88 /* PreviewPhotoViewCell.swift in Sources */,
+				03D5A98EE2D2D0B2078F317E62F6D896 /* PreviewVideoControlViewCell.swift in Sources */,
+				68CD5EC2F40806FB6A9167FA330CBFBF /* PreviewVideoViewCell.swift in Sources */,
+				BA7995177056D8F0E7D2FE0CA7840CD6 /* PreviewViewConfiguration.swift in Sources */,
+				56CD9E5578D0B31021C4353522DB1EE9 /* ProgressCircleView.swift in Sources */,
+				F087894465D0105BA25DD4B806DD8499 /* ProgressCricleJoinView.swift in Sources */,
+				05572E665EC6A989FB3A9ABD1BA8D284 /* ProgressHUD.swift in Sources */,
+				692C2B24285674C82D2A4D2699071805 /* ProgressImageView.swift in Sources */,
+				3C9E5BF952371DAA3D96DE65F052659F /* ProgressIndefiniteView.swift in Sources */,
+				3DA6E6E13131B5587D24F15DDCE74CA7 /* SelectBoxConfiguration.swift in Sources */,
+				182B868585A0C5E23906926E21025624 /* SelectBoxView.swift in Sources */,
+				A7E1DCCB9189F5BE6E23647EA0452AA6 /* SliderView.swift in Sources */,
+				1460EC8A4D20B467B4118ACF9E2660BA /* SystemCameraConfiguration.swift in Sources */,
+				CE15E728B008B51A78BF78E7F0A7FF09 /* SystemCameraViewController.swift in Sources */,
+				DF7D71256E02D2319FD08205354B0574 /* TextManager.swift in Sources */,
+				3F27A312EAA30D112CE19BBB6BA22620 /* TickView.swift in Sources */,
+				7CF17B0A4697BFB1A0E8B526949FF786 /* VideoPlayerView.swift in Sources */,
+				ABD8CB9EAA97F29E70B1E330C3DCA57B /* VideoPlaySliderView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C2CDE4110CA2B262163C676FE0CC001C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D45C5D750935E36D8A781F7560649A4C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				32BE94F4512C6A469842254D931BD176 /* Pods-HXPhotoPickerExample-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FEDA6A012B29FB424DE591D77A595885 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				62E97573FDD65B9FDB097C4B9F2213AC /* Pods-SwiftUIExample-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		10F47E827E8A41D6E0B6AD49D8954B1D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = HXPhotoPicker;
+			target = F8051AA643C524FA4E210DD0E6E62332 /* HXPhotoPicker */;
+			targetProxy = 0C2D1FDC81B8B26601E106D3BCBAEF99 /* PBXContainerItemProxy */;
+		};
+		6DEE385659B927F9A3E6E4D6B12AE025 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "HXPhotoPicker-HXPhotoPicker_Privacy";
+			target = 4A04CD391AA4051BA344312125D5AAD5 /* HXPhotoPicker-HXPhotoPicker_Privacy */;
+			targetProxy = CE9FEFCF66E372756C1523C4EFE8C88D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3D99B13613D0D49C6AE11946BB9C0AD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BD623A4951E8B51BA61B4A9AB974E971 /* HXPhotoPicker.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/HXPhotoPicker";
+				IBSC_MODULE = HXPhotoPicker;
+				INFOPLIST_FILE = "Target Support Files/HXPhotoPicker/ResourceBundle-HXPhotoPicker_Privacy-HXPhotoPicker-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				PRODUCT_NAME = HXPhotoPicker_Privacy;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		5CBED4BEFDDBDD8A04881AE64964401C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8DF51D230A702BC7854ACDD7740547DF /* Pods-HXPhotoPickerExample.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-HXPhotoPickerExample/Pods-HXPhotoPickerExample-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-HXPhotoPickerExample/Pods-HXPhotoPickerExample.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		7EE7A78859F657F6BEFC651185B43192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		848542EC8D0AD314207BEB9339ED93AF /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 85FF8149199E22273D3FCCE66BF6B7C8 /* Pods-SwiftUIExample.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-SwiftUIExample/Pods-SwiftUIExample-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SwiftUIExample/Pods-SwiftUIExample.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		B46FBB11639FAD3755388B9D6F883C71 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A436B59B7B28EBC503600F95965F2167 /* HXPhotoPicker.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/HXPhotoPicker/HXPhotoPicker-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/HXPhotoPicker/HXPhotoPicker-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/HXPhotoPicker/HXPhotoPicker.modulemap";
+				PRODUCT_MODULE_NAME = HXPhotoPicker;
+				PRODUCT_NAME = HXPhotoPicker;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		C5EB6147AC2832991FB6510AEC84C846 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BD623A4951E8B51BA61B4A9AB974E971 /* HXPhotoPicker.debug.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/HXPhotoPicker/HXPhotoPicker-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/HXPhotoPicker/HXPhotoPicker-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/HXPhotoPicker/HXPhotoPicker.modulemap";
+				PRODUCT_MODULE_NAME = HXPhotoPicker;
+				PRODUCT_NAME = HXPhotoPicker;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		D299434AB35E7FD6F7921C8EF24742FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		D75FDDB5B7070E481EE9638E431DC451 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 77695630F59D4DF584FD5FEDC67D5B77 /* Pods-HXPhotoPickerExample.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-HXPhotoPickerExample/Pods-HXPhotoPickerExample-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-HXPhotoPickerExample/Pods-HXPhotoPickerExample.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		DDC18CDE7B778A6C548C68F247348650 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A436B59B7B28EBC503600F95965F2167 /* HXPhotoPicker.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/HXPhotoPicker";
+				IBSC_MODULE = HXPhotoPicker;
+				INFOPLIST_FILE = "Target Support Files/HXPhotoPicker/ResourceBundle-HXPhotoPicker_Privacy-HXPhotoPicker-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				PRODUCT_NAME = HXPhotoPicker_Privacy;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		F9D0A163CBB7F705076A187B9E527FE3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D6453D04DE6B3036A22A5604AE11E881 /* Pods-SwiftUIExample.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-SwiftUIExample/Pods-SwiftUIExample-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SwiftUIExample/Pods-SwiftUIExample.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0262E4D4920B6EC347A0D54804929013 /* Build configuration list for PBXNativeTarget "HXPhotoPicker-HXPhotoPicker_Privacy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D99B13613D0D49C6AE11946BB9C0AD4 /* Debug */,
+				DDC18CDE7B778A6C548C68F247348650 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D299434AB35E7FD6F7921C8EF24742FF /* Debug */,
+				7EE7A78859F657F6BEFC651185B43192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4A3291E97BA288269A89BE1DC74EB1E7 /* Build configuration list for PBXNativeTarget "Pods-SwiftUIExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F9D0A163CBB7F705076A187B9E527FE3 /* Debug */,
+				848542EC8D0AD314207BEB9339ED93AF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9DA0C1B5FFADB9F9B561227AB29E37AC /* Build configuration list for PBXNativeTarget "HXPhotoPicker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C5EB6147AC2832991FB6510AEC84C846 /* Debug */,
+				B46FBB11639FAD3755388B9D6F883C71 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B08D194CE1346A5B997F26CF3E787B82 /* Build configuration list for PBXNativeTarget "Pods-HXPhotoPickerExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5CBED4BEFDDBDD8A04881AE64964401C /* Debug */,
+				D75FDDB5B7070E481EE9638E431DC451 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}
