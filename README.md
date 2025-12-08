@@ -5,7 +5,7 @@ dependencies: [
 ```
 
 ```
-Sources/HXPhotoPicker/Core/Util/PhotoManager.swift
-" var indicatorType: IndicatorType = .system"
+1.Sources/HXPhotoPicker/Core/Util/PhotoManager.swift
+ var indicatorType: IndicatorType = .system
 ->  var indicatorType: IndicatorType = .circle
 ```
