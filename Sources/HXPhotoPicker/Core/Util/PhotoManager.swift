@@ -79,7 +79,7 @@ public final class PhotoManager: NSObject {
     /// 自带的bundle文件
     var bundle: Bundle?
     /// 加载指示器类型
-    var indicatorType: IndicatorType = .system
+    var indicatorType: IndicatorType = .circle
     
     #if HXPICKER_ENABLE_PICKER
     public var pickerResultCompression: PhotoAsset.Compression? = nil
